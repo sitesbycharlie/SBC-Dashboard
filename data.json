@@ -1,10 +1,10 @@
 {
- "asOf": "27 Nov 2026, 17:18 Dublin",
- "asOfISO": "2026-11-27T17:18+00:00",
+ "asOf": "30 Nov 2026, 09:22 Dublin",
+ "asOfISO": "2026-11-30T09:22+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
-  "tracker": "2026-11-27 ~09:02 Europe/Dublin",
-  "agents": "2026-11-27T17:18:00+00:00"
+  "tracker": "2026-11-30 ~09:05 Europe/Dublin",
+  "agents": "2026-11-30T09:22:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,29 +86,29 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "27 Nov 17:18",
+   "last": "30 Nov 09:22",
    "acts": [
+    "Logged six first-touch emails sent 27 Nov by Emailer: Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon, and Vicky's Make Up & Beauty",
+    "Logged four Instagram DMs Charlie sent himself on 29 Nov: Lucy Ward Coaching, Love in Motion, Mel C Coaching, and Beauty By Tori",
+    "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged Emailer's 24 Nov 16:30 follow-up email to The Burn Studio, re-sharing the website concepts link",
-    "Logged nine 16 Nov batch catch-up emails as sent 24 Nov ~13:43 by Chaser, after Charlie's go at 13:41",
-    "Set every bot to report its status to Mission Control after each job, and shipped the darker HUD layout fixes",
-    "Logged Zoee Feeney Fitness as Replied — not now, warm for later. Cancelled her Wednesday email and Day 5, 9 and 14 follow-ups",
-    "Logged four Instagram DMs as sent on 23 Nov (Aoife, Steph, Bar-Strength and Zoee) and set email follow-ups for Wednesday, 25 Nov",
-    "Closed the Station House Dental lead as lost, with no further follow-ups"
+    "Logged nine 16 Nov batch catch-up emails as sent 24 Nov ~13:43 by Chaser, after Charlie's go at 13:41"
    ],
    "queue": [
-    "Send plan Mon 23 – Fri 27 Nov (21 of 79 sent)",
-    "Today's 5 first-touch emails are ready for approval: Aoife McGill PT, Steph Fit Coaching, Creamers Barbershop, Wall St Barber Shop, and King & Crew Barbershop",
-    "Still pending: five 17 Nov batch catch-ups; T's Barbers message draft; Bar-Strength email follow-up if an address is confirmed",
-    "Gym Day 9s (Limitless, O'Flaherty, Pure Grit, Fitsquad) were ready Thursday 26 Nov and are still waiting for approval to send",
-    "Fitness batch slotted for Thu 26 / Fri 27"
+    "Approve the 5 Day 14 finals for the 17 Nov batch (due today) and the 9 overdue Day 14s for the 16 Nov batch",
+    "Decide whether to fold or send the gym emails due Tuesday, 1 Dec",
+    "Approve the 8 new gym and PT first-touch emails; decide whether to email prospects who were also in Sunday's DM batch",
+    "Approve which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
+    "Aoife McGill PT and Steph Fit Coaching first-touch emails are still held",
+    "Sunday lead batch (28 fresh leads, 19 with email) waiting for review"
    ],
    "waiting": [
-    "Go-ahead on the bespoke redesign direction",
-    "Approve the T's Barbers Facebook or Booksy message, and who sends it",
-    "Approval on the five catch-ups for the 17 Nov batch (planned Wed 25 Nov)",
-    "Approval to send the four gym Day 9 follow-ups due 26 Nov",
-    "Go on today's 5 first-touch emails (Aoife McGill PT, Steph Fit Coaching, Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop)",
-    "Don Maguire's commitment by Friday, 27 Nov"
+    "Approval on the 5 Day 14 finals for the 17 Nov batch (due today) and the 9 overdue Day 14s for the 16 Nov batch",
+    "Whether to fold or send the gym emails due Tuesday, 1 Dec",
+    "Approval on the 8 new gym and PT first-touch emails, including whether to email anyone already in Sunday's DM batch",
+    "Approval on which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
+    "Go on the held first-touch emails for Aoife McGill PT and Steph Fit Coaching",
+    "Review of Prospector's Sunday lead batch"
    ]
   },
   "prospector": {
@@ -116,41 +116,43 @@
    "name": "Prospector",
    "role": "Finds leads with no or weak sites",
    "group": "lead",
-   "status": "idle",
-   "last": "23 Nov 17:21",
+   "status": "waiting",
+   "last": "29 Nov 06:32",
    "acts": [
+    "Sunday batch: 28 fresh leads researched, 19 with email, ready for review",
     "Finished the Tapa Gym email search: no confirmed address found. Remaining channel is phone",
-    "Told Emailer that Tapa cannot go on the email list",
     "Delivered 25 Ireland-wide fitness leads (+14 partials) on 22 Nov, already handed to DMer and Emailer"
    ],
    "queue": [
-    "Sunday routine next runs Sun 29 Nov ~6 AM, ready by 10 AM",
-    "Ireland-wide, Donegal and neighbours first; fitness → barbers → salons → other"
+    "Sunday lead batch is waiting for Charlie's review",
+    "Sunday routine next runs Sun 6 Dec ~6 AM, ready by 10 AM",
+    "Ireland-wide, Donegal and neighbours first; fitness → barbers -> salons -> other"
    ],
-   "waiting": []
+   "waiting": [
+    "Review of the Sunday lead batch (28 fresh leads, 19 with email)"
+   ]
   },
   "dmer": {
    "id": "dmer",
    "name": "DMer",
    "role": "Instagram DM outreach",
    "group": "lead",
-   "status": "waiting",
-   "last": "25 Nov 09:05",
+   "status": "working",
+   "last": "29 Nov 18:02",
    "acts": [
+    "Charlie sent four Instagram DMs himself on the evening of 29 Nov: Lucy Ward Coaching (~17:49), Love in Motion (~18:02), Mel C Coaching (~18:02) and Beauty By Tori (~18:06)",
     "Cleaned the T's Barbers (Sligo) message and showed it to Charlie for approval",
     "Drafted and cleaned a Facebook message for T's Barbers (Sligo), ready for Wednesday, 25 Nov",
     "Logged Zoee Feeney Fitness as replied: not now, maybe later",
-    "Aoife and Steph messages confirmed sent by Charlie on 23 Nov",
-    "Bar-Strength and Zoee logged as sent 23 Nov; exact times still to confirm"
+    "Aoife and Steph messages confirmed sent by Charlie on 23 Nov"
    ],
    "queue": [
-    "T's Barbers Facebook or Booksy message is ready for Wednesday, 25 Nov, pending Charlie's approval and who sends it",
-    "Confirm exact send times for Bar-Strength and Zoee, if known",
-    "Rest of the week's planned messages, plus 25 fitness messages from Thursday, 26 Nov / Friday, 27 Nov"
+    "Sunday's 28 Instagram drafts are waiting for Charlie to say which go out, and whether the gym ones should be reworked with a new-year angle",
+    "T's Barbers Facebook or Booksy message is still waiting for Charlie's approval and who sends it"
    ],
    "waiting": [
-    "Approve the T's Barbers message for Wednesday, 25 Nov, and say who sends it",
-    "Exact send times for Bar-Strength and Zoee, if known"
+    "Approve which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
+    "Approve the T's Barbers message and say who sends it"
    ]
   },
   "emailer": {
@@ -159,25 +161,22 @@
    "role": "Cold first-touch emails",
    "group": "lead",
    "status": "waiting",
-   "last": "27 Nov 09:45",
+   "last": "27 Nov 18:00",
    "acts": [
-    "Prepared today's 5 first-touch emails: Aoife McGill PT, Steph Fit Coaching, Creamers Barbershop, Wall St Barber Shop, and King & Crew Barbershop",
+    "Sent six first-touch emails on 27 Nov: Creamers Barbershop, Wall St Barber Shop and King & Crew Barbershop at 17:43, then Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty at 18:00",
+    "Prepared first-touch emails for Aoife McGill PT and Steph Fit Coaching, which are still held",
     "Sent a follow-up email to The Burn Studio at 16:30 on 24 Nov, re-sharing the website concepts link after the Sunday meeting",
-    "Sent five approved first-touch emails (Intensity Fitness, MriduYoga, Orlaith's Barber Shop, T's Barbers, AAlba Foot Clinic); the T's Barbers message bounced",
-    "Merged inbox checks into one hourly routine",
-    "Zoee Feeney Fitness email follow-up cancelled after her 23 Nov reply; no email to her is queued",
-    "Bar-Strength has no email in current drafts; confirm whether a public address exists before sending, and do not invent one",
-    "T's Barbers stays off the email list (bounced); no email follow-ups queued"
+    "Sent five approved first-touch emails earlier in the week (Intensity Fitness, MriduYoga, Orlaith's Barber Shop, T's Barbers, AAlba Foot Clinic); the T's Barbers message bounced"
    ],
    "queue": [
-    "Today's 5 first-touch emails awaiting Charlie's go-ahead: Aoife McGill PT, Steph Fit Coaching, Creamers Barbershop, Wall St Barber Shop, and King & Crew Barbershop",
-    "Remaining first-touch emails in this week's plan and the spill list",
-    "Remaining fitness emails, each 2–3 days after that business's message (Zoee's email is cancelled)",
-    "4 need fixes (EVOLVE, Edel, LD Beauty, Prestige)",
+    "Aoife McGill PT and Steph Fit Coaching first-touch emails are still held",
+    "8 new gym and PT first-touch emails were cleaned on 30 Nov and are waiting for approval, including a decision on prospects who were also in Sunday's DM batch",
+    "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon",
     "Bar-Strength email follow-up only if a public address is confirmed"
    ],
    "waiting": [
-    "Go on today's 5 first-touch emails (Aoife McGill PT, Steph Fit Coaching, Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop)",
+    "Go on the held first-touch emails for Aoife McGill PT and Steph Fit Coaching",
+    "Approval on the 8 new gym and PT first-touch emails, and whether to email anyone already in Sunday's DM batch",
     "Whether Bar-Strength has a public email (do not invent one)"
    ]
   },
@@ -187,23 +186,20 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "26 Nov 08:56",
+   "last": "30 Nov 09:00",
    "acts": [
+    "Five cleaned-up Day 14 finals for the 17 Nov batch are on cards for Charlie, due today, 30 Nov",
     "Daily check on Thursday, 26 Nov: no replies or bounces. Reminded Charlie that the four gym Day 9s and the five catch-ups for the 17 Nov batch still need approval to send.",
-    "Daily check on Wednesday, 25 Nov: no replies or bounces. Drafted four gym Day 9 follow-ups for Thursday, 26 Nov, now with Cleaner",
-    "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch: JDV Buncrana, CrossFit Carrick, Honey Nails & Beauty, R and R Nails & Beauty, La Vie Beauty, Yoga With Sarah Mo, On The Go Coffee Co, Castle Clinic Podiatry and The Foot Care Clinic. Next: Day 14 Sunday, 29 Nov",
-    "Daily check earlier on Tuesday, 24 Nov: no replies or new bounces among 18 active prospects, and nothing new to draft today",
-    "Sent four approved follow-ups on 23 Nov: Donegal Denture Clinic, Limitless, O'Flaherty Fitness and Pure Grit",
-    "Sent a one-off extra to Donegal Denture Clinic; that sequence has ended",
-    "Day 5 sent for Limitless, O'Flaherty and Pure Grit; next Day 9 Thursday, 26 Nov, Day 14 Tuesday, 1 Dec"
+    "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch. Their Day 14s, due 29 Nov, are cleaned and still unsent, now overdue",
+    "Sent four approved follow-ups on 23 Nov: Donegal Denture Clinic, Limitless, O'Flaherty Fitness and Pure Grit"
    ],
    "queue": [
-    "5 catch-ups for the 17 Nov batch (planned Wednesday, 25 Nov) — still waiting for approval, now a day late",
-    "Gym Day 9s (Limitless, O'Flaherty, Pure Grit, Fitsquad) cleaned and shown as cards on 25 Nov for Thursday, 26 Nov — still waiting for approval. Fitsquad must drop the unverified booking-app claim",
-    "Day 14s for the 16 Nov batch on Sunday, 29 Nov"
+    "5 Day 14 finals for the 17 Nov batch are on cards, due today",
+    "9 Day 14 finals for the 16 Nov batch are overdue (due 29 Nov), cleaned and still waiting for approval",
+    "Gym emails due Tuesday, 1 Dec, pending Charlie's fold-or-send decision"
    ],
    "waiting": [
-    "Approval to send the four gym Day 9s and the five catch-ups for the 17 Nov batch"
+    "Approve the 5 Day 14 finals for the 17 Nov batch (today) and the 9 overdue Day 14s for the 16 Nov batch, then fold or send the gym emails for Tuesday, 1 Dec"
    ]
   },
   "cleaner": {
@@ -212,20 +208,17 @@
    "role": "Polishes every draft",
    "group": "lead",
    "status": "idle",
-   "last": "25 Nov 09:04",
+   "last": "30 Nov 09:20",
    "acts": [
+    "Cleaned 8 new gym and PT first-touch emails on 30 Nov, average 6.6 before cleaning",
     "Cleaned the first-touch message for T's Barbers in Sligo",
-    "Polished a follow-up email to The Burn Studio re-sharing the website concepts link",
-    "Polished today's outreach: 24 fitness emails, 7 v2 emails, the Aoife and Steph DM-reference lines, and the T's Barbers Messenger draft",
-    "The polished Burn Studio concepts follow-up was sent by Emailer on 24 Nov at 16:30; the other polished outreach emails have not been sent yet"
+    "Polished a follow-up email to The Burn Studio re-sharing the website concepts link"
    ],
    "queue": [
-    "4 gym Day 9 follow-ups from Chaser for Thursday, 26 Nov",
     "Standing by for rewrites"
    ],
    "waiting": [
-    "Approve the T's Barbers message and the 4 follow-ups Chaser plans for Thursday, 26 Nov",
-    "Confirm whether the “more gyms around Donegal” line is true before those emails go out"
+    "Approve the 8 first-touch emails, and decide whether to email prospects who were also in Sunday's DM batch"
    ]
   },
   "onboarder": {
@@ -273,9 +266,9 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "27 Nov 09:07",
+   "last": "30 Nov 09:05",
    "acts": [
-    "Daily finance check done. Live Stripe still has no charges or subscriptions, and no new payment activity.",
+    "Reran the daily finance check on 30 Nov after Stripe reconnected. Live Stripe still has no charges, customers, subscriptions or invoices, and no new checkout sessions. Payment links are unchanged.",
     "Payment links for Chào Donegal and Don Maguire Fitness are live and waiting"
    ],
    "queue": [],
@@ -380,6 +373,41 @@
   }
  },
  "ticker": [
+  {
+   "t": "30 Nov 09:22",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "30 Nov 09:20",
+   "who": "Cleaner",
+   "text": "Cleaned 8 new gym and PT first-touch emails, average 6.6 before cleaning."
+  },
+  {
+   "t": "30 Nov 09:05",
+   "who": "Ledger",
+   "text": "Daily finance check rerun after Stripe reconnected. Live Stripe still has no charges, customers, subscriptions or invoices, and no new checkout sessions."
+  },
+  {
+   "t": "30 Nov 09:00",
+   "who": "Chaser",
+   "text": "Five cleaned-up Day 14 finals for the 17 Nov batch are on cards for Charlie, due today. Nine Day 14s for the 16 Nov batch are still overdue."
+  },
+  {
+   "t": "29 Nov 18:02",
+   "who": "DMer",
+   "text": "Charlie sent four Instagram DMs himself this evening: Lucy Ward Coaching, Love in Motion, Mel C Coaching and Beauty By Tori."
+  },
+  {
+   "t": "29 Nov 06:32",
+   "who": "Prospector",
+   "text": "Sunday batch: 28 fresh leads researched, 19 with email, ready for review."
+  },
+  {
+   "t": "27 Nov 18:00",
+   "who": "Emailer",
+   "text": "Sent six first-touch emails: Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon, and Vicky's Make Up & Beauty."
+  },
   {
    "t": "27 Nov 17:18",
    "who": "Chief",
@@ -1372,7 +1400,7 @@
    "name": "Sparkling Nails",
    "category": "Nails",
    "county": "Donegal",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Instagram"
   },
   {
@@ -1443,14 +1471,14 @@
    "name": "King & Crew Barbershop",
    "category": "Barber",
    "county": "Donegal",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Instagram"
   },
   {
    "name": "Nikki's Beauty Salon",
    "category": "Beauty",
    "county": "Donegal",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Instagram"
   },
   {
@@ -1495,7 +1523,7 @@
    "name": "Vicky's Make Up & Beauty",
    "category": "Beauty",
    "county": "Sligo",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Instagram"
   },
   {
@@ -1516,7 +1544,7 @@
    "name": "Creamers Barbershop",
    "category": "Barber",
    "county": "Leitrim",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Instagram"
   },
   {
@@ -1530,7 +1558,7 @@
    "name": "Wall St Barber Shop",
    "category": "Barber",
    "county": "Leitrim",
-   "stage": "New",
+   "stage": "Contacted",
    "channel": "Email"
   },
   {
@@ -1788,6 +1816,36 @@
    "stage": "New",
    "channel": "Instagram",
    "fitness": true
+  },
+  {
+   "name": "Lucy Ward Coaching",
+   "category": "Coach",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Instagram",
+   "fitness": true
+  },
+  {
+   "name": "Love in Motion",
+   "category": "Wedding content creator",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Instagram"
+  },
+  {
+   "name": "Mel C Coaching",
+   "category": "Women's health nutrition / PT coach",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Instagram",
+   "fitness": true
+  },
+  {
+   "name": "Beauty By Tori",
+   "category": "Lash artist + courses",
+   "county": "Dublin",
+   "stage": "Contacted",
+   "channel": "Instagram"
   }
  ],
  "sequences": [
@@ -1835,7 +1893,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1847,7 +1905,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1859,7 +1917,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1883,7 +1941,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1895,7 +1953,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1907,7 +1965,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1919,7 +1977,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1931,7 +1989,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1943,7 +2001,7 @@
    "first": "2026-11-16",
    "stage": "Day 9 sent",
    "overdue": "",
-   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Next: Day 14 Sun 29 Nov. No reply yet.",
+   "next": "Catch-up (Day 5/9) sent 24 Nov ~13:43 by Chaser, as a reply in the original thread. Day 14 was due 29 Nov; cleaned and on cards since 28 Nov, still unsent and overdue as of 30 Nov. No reply yet.",
    "response": "No reply",
    "fitness": false
   },
@@ -1955,7 +2013,7 @@
    "first": "2026-11-17",
    "stage": "Day 1 first touch",
    "overdue": "Day 5 was due 21 Nov, not sent",
-   "next": "Day 9 catch-up (17 Nov batch) Wed 25 Nov",
+   "next": "Day 14 final is due 30 Nov; a cleaned folded final is on cards, waiting for approval.",
    "response": "No reply",
    "fitness": false
   },
@@ -1967,7 +2025,7 @@
    "first": "2026-11-17",
    "stage": "Day 1 first touch",
    "overdue": "Day 5 was due 21 Nov, not sent",
-   "next": "Day 9 catch-up (17 Nov batch) Wed 25 Nov",
+   "next": "Day 14 final is due 30 Nov; a cleaned folded final is on cards, waiting for approval.",
    "response": "No reply",
    "fitness": false
   },
@@ -1979,7 +2037,7 @@
    "first": "2026-11-17",
    "stage": "Day 1 first touch",
    "overdue": "Day 5 was due 21 Nov, not sent",
-   "next": "Day 9 catch-up (17 Nov batch) Wed 25 Nov",
+   "next": "Day 14 final is due 30 Nov; a cleaned folded final is on cards, waiting for approval.",
    "response": "No reply",
    "fitness": false
   },
@@ -1991,7 +2049,7 @@
    "first": "2026-11-17",
    "stage": "Day 1 first touch",
    "overdue": "Day 5 was due 21 Nov, not sent",
-   "next": "Day 9 catch-up (17 Nov batch) Wed 25 Nov",
+   "next": "Day 14 final is due 30 Nov; a cleaned folded final is on cards, waiting for approval.",
    "response": "No reply",
    "fitness": false
   },
@@ -2003,7 +2061,7 @@
    "first": "2026-11-17",
    "stage": "Day 1 first touch",
    "overdue": "Day 5 was due 21 Nov, not sent",
-   "next": "Day 9 catch-up (17 Nov batch) Wed 25 Nov",
+   "next": "Day 14 final is due 30 Nov; a cleaned folded final is on cards, waiting for approval.",
    "response": "No reply",
    "fitness": false
   },
@@ -2015,7 +2073,7 @@
    "first": "2026-11-18",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "Day 9 due 26 Nov · Day 14 due 1 Dec (Chaser)",
+   "next": "Day 9 was due 26 Nov and is still waiting for approval. Day 14 due 1 Dec, pending Charlie's fold-or-send decision.",
    "response": "No reply",
    "fitness": false
   },
@@ -2027,7 +2085,7 @@
    "first": "2026-11-18",
    "stage": "Day 1 first touch",
    "overdue": "",
-   "next": "Day 5 dropped from today (unverified booking-app line) · Day 9 Thu 26 Nov must drop that claim",
+   "next": "Day 5 dropped (unverified booking-app line). Day 9 due 26 Nov is still waiting for approval and must drop that claim. Day 14 due 1 Dec, pending Charlie's fold-or-send decision.",
    "response": "No reply",
    "fitness": false
   },
@@ -2039,7 +2097,7 @@
    "first": "2026-11-18",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "Day 9 due 26 Nov · Day 14 due 1 Dec (Chaser)",
+   "next": "Day 9 was due 26 Nov and is still waiting for approval. Day 14 due 1 Dec, pending Charlie's fold-or-send decision.",
    "response": "No reply",
    "fitness": false
   },
@@ -2051,7 +2109,7 @@
    "first": "2026-11-18",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "Day 9 due 26 Nov · Day 14 due 1 Dec (Chaser)",
+   "next": "Day 9 was due 26 Nov and is still waiting for approval. Day 14 due 1 Dec, pending Charlie's fold-or-send decision.",
    "response": "No reply",
    "fitness": false
   },
@@ -2062,7 +2120,7 @@
    "channel": "Email",
    "first": "2026-11-23",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 27 Nov, not sent",
    "next": "Day 5 due 27 Nov (Chaser)",
    "response": "No reply",
    "fitness": true
@@ -2074,7 +2132,7 @@
    "channel": "Email",
    "first": "2026-11-23",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 27 Nov, not sent",
    "next": "Day 5 due 27 Nov (Chaser)",
    "response": "No reply",
    "fitness": true
@@ -2086,7 +2144,7 @@
    "channel": "Email",
    "first": "2026-11-23",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 27 Nov, not sent",
    "next": "Day 5 due 27 Nov (Chaser)",
    "response": "No reply",
    "fitness": false
@@ -2110,13 +2168,165 @@
    "channel": "Email",
    "first": "2026-11-23",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 27 Nov, not sent",
    "next": "Day 5 due 27 Nov (Chaser)",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Creamers Barbershop",
+   "category": "Barber",
+   "county": "Leitrim",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 17:43:36 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Wall St Barber Shop",
+   "category": "Barber",
+   "county": "Leitrim",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 17:43:46 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "King & Crew Barbershop",
+   "category": "Barber",
+   "county": "Donegal",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 17:43:52 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Sparkling Nails",
+   "category": "Nails",
+   "county": "Donegal",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 18:00:19 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Nikki's Beauty Salon",
+   "category": "Beauty",
+   "county": "Donegal",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 18:00:25 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Vicky's Make Up & Beauty",
+   "category": "Beauty",
+   "county": "Sligo",
+   "channel": "Email",
+   "first": "2026-11-27",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 27 Nov 2026, 18:00:29 Europe/Dublin by Emailer. No reply yet. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
    "fitness": false
   }
  ],
  "history": [
+  {
+   "date": "2026-11-29",
+   "name": "Lucy Ward Coaching",
+   "channel": "DM",
+   "type": "Instagram DM",
+   "angle": "Instagram DM — new-year-rush / client-proof",
+   "outcome": "Sent"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Love in Motion",
+   "channel": "DM",
+   "type": "Instagram DM",
+   "angle": "Instagram DM — dedicated-website",
+   "outcome": "Sent"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Mel C Coaching",
+   "channel": "DM",
+   "type": "Instagram DM",
+   "angle": "Instagram DM — dedicated-website / new-year-rush",
+   "outcome": "Sent"
+  },
+  {
+   "date": "2026-11-29",
+   "name": "Beauty By Tori",
+   "channel": "DM",
+   "type": "Instagram DM",
+   "angle": "Instagram DM — dedicated-website",
+   "outcome": "Sent"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Creamers Barbershop",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "the Creamers Barbershop link",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Wall St Barber Shop",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "Wall St Barber Shop",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "King & Crew Barbershop",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "King & Crew in Buncrana",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Sparkling Nails",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "Sparkling Nails and Treatwell",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Nikki's Beauty Salon",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "Nikki's Beauty in Bunbeg",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-27",
+   "name": "Vicky's Make Up & Beauty",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "nicebride.ie isn't working",
+   "outcome": "No reply"
+  },
   {
    "date": "2026-11-24",
    "name": "JDV Buncrana",
@@ -2542,15 +2752,19 @@
   },
   {
    "label": "16 Nov batch (9 + 1 bounce)",
-   "detail": "Day 5 (20 Nov) was not sent on the day. Day 9 catch-ups were sent Tuesday, 24 Nov ~13:43. Day 14 due 29 Nov. Donegal Barber bounced and moved to a Facebook DM for Charlie."
+   "detail": "Day 9 catch-ups were sent Tuesday, 24 Nov ~13:43. Day 14s were due 29 Nov; they have been cleaned and are still unsent, now overdue, waiting for approval."
   },
   {
    "label": "17 Nov batch (5)",
-   "detail": "Day 5 (21 Nov) not sent. Day 9 catch-ups Wed 25 Nov, Day 14 due 30 Nov."
+   "detail": "Day 5 (21 Nov) was not sent. Day 9 catch-ups planned for Wed 25 Nov were not sent either. Day 14 finals are due 30 Nov; five cleaned folded finals are on cards, waiting for approval."
   },
   {
    "label": "18 Nov gyms (4)",
-   "detail": "Day 5 sent Monday, 23 Nov for Limitless, O'Flaherty and Pure Grit (Fitsquad Day 5 was dropped). Day 9 Thu 26 Nov, Day 14 due 1 Dec. Fitsquad Day 9 must drop the unverified booking-app claim."
+   "detail": "Day 5 sent Monday, 23 Nov for Limitless, O'Flaherty and Pure Grit (Fitsquad Day 5 was dropped). Day 9s due 26 Nov are still waiting for approval. Day 14s are due Tuesday, 1 Dec, pending Charlie's fold-or-send decision. Fitsquad Day 9 must drop the unverified booking-app claim."
+  },
+  {
+   "label": "27 Nov first-touch (6)",
+   "detail": "Emailer sent six first-touch emails on 27 Nov: Creamers Barbershop, Wall St Barber Shop and King & Crew at 17:43, then Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty at 18:00. Day 5 due 1 Dec, Day 9 due 5 Dec, Day 14 due 10 Dec."
   }
  ],
  "dmNote": "33 cold DMs, 1 warm DM and 25 fitness DMs are drafted and waiting on Charlie's approval.",
@@ -2563,13 +2777,13 @@
   "emailFitness": 24
  },
  "outreach": {
-  "dmsThisWeek": 4,
+  "dmsThisWeek": 0,
   "dmTarget": 25,
-  "emailsThisWeek": 18,
-  "emailsLastWeek": 21,
-  "thisWeekLabel": "w/c 23 Nov",
-  "lastWeekLabel": "16–19 Nov, +1 bounce",
-  "note": "Cold replies this week: 1 (Zoee Feeney Fitness, 23 Nov). Confirmed Instagram DMs this week: 4 of 25 (Aoife McGill and Steph Fit, sent by Charlie on 23 Nov; Bar-Strength and Zoee Feeney also logged as sent that day). Zoee replied the same day: not looking for a website at the moment, but might be later and will keep Charlie's details. Status: not now, warm for later. Her Wednesday, 25 Nov email follow-up has been cancelled and removed from the send plan, and Day 5, 9 and 14 follow-ups are cancelled. A possible light check-in in about three months (late Feb 2027) is noted, if Charlie wants. Email follow-ups for Aoife, Steph and Bar-Strength remain scheduled for Wednesday, 25 Nov. Bar-Strength has no email in the current drafts; Emailer will confirm whether a public address exists before sending. Tapa Gym was messaged by Charlie on 16 Nov (still unseen) and counts in last week, not the week of 23 Nov. T's Barbers: a Facebook or Booksy message is planned for Wednesday, 25 Nov, and needs Charlie's approval. No further email follow-ups are queued, because the first-touch address was not valid. Station House Dental was closed as lost on 23 Nov, with no further follow-ups. Don Maguire remains at verbal yes, with commitment due by Friday, 27 Nov. Last emails out: Emailer sent a follow-up to The Burn Studio at 16:30 on 24 Nov, re-sharing the website concepts link. Earlier on 24 Nov: nine Chaser catch-up follow-ups for the 16 Nov batch around 13:43. Earlier this week: four Chaser follow-ups around 15:17 and four first-touches delivered around 15:11, all on 23 Nov. The T's Barbers message bounced and is not counted as delivered. One earlier warm reply is also logged (Reform, 13 Nov)."
+  "emailsThisWeek": 0,
+  "emailsLastWeek": 24,
+  "thisWeekLabel": "w/c 30 Nov",
+  "lastWeekLabel": "23–29 Nov, +1 bounce",
+  "note": "This week (w/c 30 Nov) is just under way. Waiting on Charlie: 5 Day 14 finals for the 17 Nov batch (due today), 9 overdue Day 14s for the 16 Nov batch, a fold-or-send decision on the gym emails due Tuesday 1 Dec, 8 new gym and PT first-touch emails, and which of Sunday's 28 DMs go out. Last week (w/c 23 Nov): 8 of 25 Instagram DMs confirmed sent — four on 23 Nov (Aoife McGill, Steph Fit, Bar-Strength and Zoee Feeney) and four Charlie sent himself on the evening of 29 Nov (Lucy Ward Coaching, Love in Motion, Mel C Coaching and Beauty By Tori). Cold replies last week: 1 (Zoee Feeney Fitness, 23 Nov; not now, warm for later; her email and Day 5, 9 and 14 follow-ups stay cancelled). Last emails out: Emailer sent six first-touch emails on 27 Nov (Creamers Barbershop, Wall St Barber Shop and King & Crew at 17:43, then Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty at 18:00). Day 5 due 1 Dec. Aoife and Steph first-touch emails are still held. Earlier last week: a Burn Studio concepts follow-up at 16:30 on 24 Nov, nine Chaser catch-ups for the 16 Nov batch around 13:43 on 24 Nov, and four Chaser follow-ups plus four first-touches on 23 Nov. The T's Barbers first-touch bounced and is not counted as delivered. T's Barbers Facebook or Booksy message is still waiting for approval. Don Maguire's commitment target of Friday, 27 Nov has passed with no new check-in confirming it."
  },
  "sendPlanWeek": "Mon 23 – Fri 27 Nov",
  "sendPlanTarget": 79,
@@ -3188,7 +3402,7 @@
    "name": "Sparkling Nails",
    "action": "First-touch email",
    "fitness": false,
-   "status": "Pending approval",
+   "status": "Sent",
    "warm": false
   },
   {
@@ -3233,7 +3447,7 @@
    "name": "Wall St Barber Shop",
    "action": "First-touch email",
    "fitness": false,
-   "status": "Pending approval",
+   "status": "Sent",
    "warm": false
   },
   {
@@ -3316,17 +3530,49 @@
    "fitness": false,
    "status": "Pending approval",
    "warm": true
+  },
+  {
+   "day": "Fri 27 Nov",
+   "kind": "Email",
+   "name": "Creamers Barbershop",
+   "action": "First-touch email (spill, sent 27 Nov)",
+   "fitness": false,
+   "status": "Sent",
+   "warm": false
+  },
+  {
+   "day": "Fri 27 Nov",
+   "kind": "Email",
+   "name": "King & Crew Barbershop",
+   "action": "First-touch email (spill, sent 27 Nov)",
+   "fitness": false,
+   "status": "Sent",
+   "warm": false
+  },
+  {
+   "day": "Fri 27 Nov",
+   "kind": "Email",
+   "name": "Nikki's Beauty Salon",
+   "action": "First-touch email (spill, sent 27 Nov)",
+   "fitness": false,
+   "status": "Sent",
+   "warm": false
+  },
+  {
+   "day": "Fri 27 Nov",
+   "kind": "Email",
+   "name": "Vicky's Make Up & Beauty",
+   "action": "First-touch email (spill, sent 27 Nov)",
+   "fitness": false,
+   "status": "Sent",
+   "warm": false
   }
  ],
- "sendPlanSpill": "10 more first-touch emails spill into next week.",
+ "sendPlanSpill": "6 first-touch emails remain on the spill list after four were pulled forward and sent on 27 Nov.",
  "spillList": [
   "Studio One Hair & Beauty",
   "Frosses Coffee Well",
-  "King & Crew Barbershop",
-  "Nikki's Beauty Salon",
   "Glam Lash by Grazka",
-  "Vicky's Make Up & Beauty",
-  "Creamers Barbershop",
   "Lydia's Beauty Rooms",
   "Glamberry",
   "Prestige Beauty Salon"
@@ -3379,7 +3625,7 @@
    "stage": "Verbal yes, awaiting commitment",
    "services": "Multi-page gym and coaching website, shop and checkout, SEO, reviews and launch assets",
    "value": "€250 setup (normally €500), months 1–6 free, then €75/mo founder rate (normally €150). Year-one cash €700",
-   "next": "TARGET: get Don's commitment this week (by Fri 27 Nov 2026)",
+   "next": "TARGET of Fri 27 Nov has passed; no new check-in has confirmed a commitment. Payment link is still live and unpaid.",
    "owner": "Charlie · Compass prepped discovery questions (16 Nov)",
    "note": "Payment link: live and unpaid, confirmed in Stripe on 25 Nov: €250 setup, 6 months included, then €75/mo subscription. No client name attached in Stripe; matched by terms. Checkout opened 17 Nov 15:33 Dublin, abandoned · 23 Nov 2026: Charlie spoke with Don: he said he'll go for it and will confirm today or over the next few days. Photo shoot in a few weeks (new equipment); hoping to go live in a few weeks. Payment date and firm go-live TBC on commitment. The original 23 Nov launch target has lapsed."
   },
