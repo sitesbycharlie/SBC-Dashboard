@@ -1,10 +1,10 @@
 {
- "asOf": "30 Nov 2026, 17:28 Dublin",
- "asOfISO": "2026-11-30T17:28+00:00",
+ "asOf": "1 Dec 2026, 09:23 Dublin",
+ "asOfISO": "2026-12-01T09:23+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
-  "tracker": "2026-11-30 ~09:05 Europe/Dublin",
-  "agents": "2026-11-30T17:28:00+00:00"
+  "tracker": "2026-12-01 ~09:00 Europe/Dublin",
+  "agents": "2026-12-01T09:23:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,15 +86,15 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "30 Nov 17:28",
+   "last": "1 Dec 09:23",
    "acts": [
-    "Logged 13 follow-up emails sent 30 Nov by Emailer: folded Day 9/14s for Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym; folded Day 5/9s for MriduYoga, Orlaith's Barber Shop and AAlba Foot Clinic; and Day 5s for Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty",
     "Twice-daily Mission Control refresh from every bot's latest check-in",
+    "Logged 13 follow-up emails sent 30 Nov by Emailer: folded Day 9/14s for Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym; folded Day 5/9s for MriduYoga, Orlaith's Barber Shop and AAlba Foot Clinic; and Day 5s for Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty",
     "Logged six first-touch emails sent 27 Nov by Emailer: Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon, and Vicky's Make Up & Beauty",
     "Logged four Instagram DMs Charlie sent himself on 29 Nov: Lucy Ward Coaching, Love in Motion, Mel C Coaching, and Beauty By Tori"
    ],
    "queue": [
-    "Approve the 5 Day 14 finals for the 17 Nov batch (due today) and the 9 overdue Day 14s for the 16 Nov batch",
+    "Approve or bin the 5 Day 14 finals for the 17 Nov batch (due 30 Nov, now overdue) and the 9 overdue Day 14s for the 16 Nov batch (due 29 Nov)",
     "Approve the 8 new gym and PT first-touch emails; decide whether to email prospects who were also in Sunday's DM batch",
     "Approve which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
     "Aoife McGill PT and Steph Fit Coaching first-touch emails, and Intensity Day 9, are still held",
@@ -102,7 +102,7 @@
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or discard the November check-in drafts for Kass PT and Michael Roarty Fitness"
    ],
    "waiting": [
-    "Approval on the 5 Day 14 finals for the 17 Nov batch (due today) and the 9 overdue Day 14s for the 16 Nov batch",
+    "Approval on the 5 Day 14 finals for the 17 Nov batch (due 30 Nov, now overdue) and the 9 overdue Day 14s for the 16 Nov batch (due 29 Nov)",
     "Approval on the 8 new gym and PT first-touch emails, including whether to email anyone already in Sunday's DM batch",
     "Approval on which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
     "Go on the held first-touch emails for Aoife McGill PT and Steph Fit Coaching, and the held Intensity Day 9",
@@ -185,19 +185,20 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "30 Nov 09:00",
+   "last": "1 Dec 09:00",
    "acts": [
-    "Five cleaned-up Day 14 finals for the 17 Nov batch are on cards for Charlie, due today, 30 Nov",
-    "The gym emails due Tuesday, 1 Dec were later sent on 30 Nov by Emailer as folded Day 9/14 follow-ups",
+    "Daily check 1 Dec: no replies or bounces. Emailer sent the four gym finals (Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym) on 30 Nov, so those sequences are ended and the old 25 Nov gym Day 9 cards must not be sent. Emailer also sent Day 5s for the six barber and beauty prospects from 27 Nov. Chaser sent nothing.",
+    "Five cleaned-up Day 14 finals for the 17 Nov batch are on cards for Charlie, due 30 Nov and now overdue",
     "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch. Their Day 14s, due 29 Nov, are cleaned and still unsent, now overdue",
     "Sent four approved follow-ups on 23 Nov: Donegal Denture Clinic, Limitless, O'Flaherty Fitness and Pure Grit"
    ],
    "queue": [
-    "5 Day 14 finals for the 17 Nov batch are on cards, due today",
-    "9 Day 14 finals for the 16 Nov batch are overdue (due 29 Nov), cleaned and still waiting for approval"
+    "5 Day 14 finals for the 17 Nov batch are on cards, due 30 Nov and now overdue",
+    "9 Day 14 finals for the 16 Nov batch are overdue (due 29 Nov), cleaned and still waiting for approval",
+    "Do not send the old gym Day 9 cards; those sequences ended when Emailer sent the folded finals on 30 Nov"
    ],
    "waiting": [
-    "Approve the 5 Day 14 finals for the 17 Nov batch (today) and the 9 overdue Day 14s for the 16 Nov batch"
+    "Approve or bin the 9 overdue Day 14 finals for the 16 Nov batch (due 29 Nov) and the 5 Day 14 finals for the 17 Nov batch (due 30 Nov). Do not send the old gym Day 9 cards"
    ]
   },
   "cleaner": {
@@ -265,9 +266,9 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "30 Nov 09:05",
+   "last": "1 Dec 09:03",
    "acts": [
-    "Reran the daily finance check on 30 Nov after Stripe reconnected. Live Stripe still has no charges, customers, subscriptions or invoices, and no new checkout sessions. Payment links are unchanged.",
+    "Completed the 1 Dec daily finance check. Live Stripe still has no charges, customers, subscriptions, invoices or balance. Payment links are unchanged. No new payment notifications.",
     "Payment links for Chào Donegal and Don Maguire Fitness are live and waiting"
    ],
    "queue": [],
@@ -374,6 +375,21 @@
   }
  },
  "ticker": [
+  {
+   "t": "1 Dec 09:23",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "1 Dec 09:03",
+   "who": "Ledger",
+   "text": "Daily finance check done. Live Stripe still has no charges, customers, subscriptions, invoices or balance, and no new payment activity."
+  },
+  {
+   "t": "1 Dec 09:00",
+   "who": "Chaser",
+   "text": "Daily check: no replies or bounces. Gym sequences ended after the 30 Nov folded finals; 14 Day 14 finals from the 16 and 17 Nov batches are still waiting for approval or to be binned."
+  },
   {
    "t": "30 Nov 17:28",
    "who": "Chief",
@@ -2097,7 +2113,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-18",
-   "stage": "Day 5 sent",
+   "stage": "Day 14 sent",
    "overdue": "",
    "next": "Folded Day 9/14 follow-up due 1 Dec sent 30 Nov 2026, 12:58:44 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Sequence complete after Day 14, pending a reply.",
    "response": "No reply",
@@ -2109,7 +2125,7 @@
    "county": "Offaly",
    "channel": "Email",
    "first": "2026-11-18",
-   "stage": "Day 1 first touch",
+   "stage": "Day 14 sent",
    "overdue": "",
    "next": "Folded Day 9/14 follow-up due 1 Dec sent 30 Nov 2026, 13:00:37 Europe/Dublin by Emailer, as a reply in the original thread. Day 5 had been dropped. No reply yet. Sequence complete after Day 14, pending a reply.",
    "response": "No reply",
@@ -2121,7 +2137,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-18",
-   "stage": "Day 5 sent",
+   "stage": "Day 14 sent",
    "overdue": "",
    "next": "Folded Day 9/14 follow-up due 1 Dec sent 30 Nov 2026, 12:58:53 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Sequence complete after Day 14, pending a reply.",
    "response": "No reply",
@@ -2133,7 +2149,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-18",
-   "stage": "Day 5 sent",
+   "stage": "Day 14 sent",
    "overdue": "",
    "next": "Folded Day 9/14 follow-up due 1 Dec sent 30 Nov 2026, 12:59:01 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Sequence complete after Day 14, pending a reply.",
    "response": "No reply",
@@ -2205,7 +2221,7 @@
    "county": "Leitrim",
    "channel": "Email",
    "first": "2026-11-27",
-   "stage": "Day 1 first touch",
+   "stage": "Day 5 sent",
    "overdue": "",
    "next": "First-touch email sent 27 Nov 2026, 17:43:36 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:35 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
@@ -2217,7 +2233,7 @@
    "county": "Leitrim",
    "channel": "Email",
    "first": "2026-11-27",
-   "stage": "Day 1 first touch",
+   "stage": "Day 5 sent",
    "overdue": "",
    "next": "First-touch email sent 27 Nov 2026, 17:43:46 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:41 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
@@ -2229,7 +2245,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-27",
-   "stage": "Day 1 first touch",
+   "stage": "Day 5 sent",
    "overdue": "",
    "next": "First-touch email sent 27 Nov 2026, 17:43:52 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:46 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
@@ -2241,7 +2257,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-27",
-   "stage": "Day 1 first touch",
+   "stage": "Day 5 sent",
    "overdue": "",
    "next": "First-touch email sent 27 Nov 2026, 18:00:19 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:52 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
@@ -2253,7 +2269,7 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-27",
-   "stage": "Day 1 first touch",
+   "stage": "Day 5 sent",
    "overdue": "",
    "next": "First-touch email sent 27 Nov 2026, 18:00:25 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:58 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
    "response": "No reply",
@@ -2375,6 +2391,14 @@
    "channel": "Email",
    "type": "Follow-up (Day 5)",
    "angle": "Day 5 follow-up — nicebride.ie isn't working",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-11-30",
+   "name": "(nicebride.ie / Vicky's Beauty Point?)",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Logged in the follow-up tracker",
    "outcome": "No reply"
   },
   {
@@ -2909,7 +2933,7 @@
  "outreach": {
   "dmsThisWeek": 0,
   "dmTarget": 25,
-  "emailsThisWeek": 13,
+  "emailsThisWeek": 14,
   "emailsLastWeek": 24,
   "thisWeekLabel": "w/c 30 Nov",
   "lastWeekLabel": "23–29 Nov, +1 bounce",
