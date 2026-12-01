@@ -1,10 +1,10 @@
 {
- "asOf": "1 Dec 2026, 13:06 Dublin",
- "asOfISO": "2026-12-01T13:06+00:00",
+ "asOf": "1 Dec 2026, 17:25 Dublin",
+ "asOfISO": "2026-12-01T17:25+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-01 ~13:00 Europe/Dublin",
-  "agents": "2026-12-01T09:23:00+00:00"
+  "agents": "2026-12-01T17:24:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,7 +86,7 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "1 Dec 09:23",
+   "last": "1 Dec 17:24",
    "acts": [
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
@@ -99,14 +99,14 @@
    "queue": [
     "Approve which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle; the 9 emailed on 30 Nov should be recast as follow-ups, not a second first-touch",
     "Steph Fit Coaching first-touch email, and Intensity Day 9, are still held",
-    "Sunday lead batch (28 fresh leads, 19 with email) waiting for review",
-    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or discard the November check-in drafts for Kass PT and Michael Roarty Fitness"
+    "Review Prospector's Donegal Town target list and choose who to approach first; Sunday's lead batch is still waiting",
+    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness"
    ],
    "waiting": [
     "Approval on which of Sunday's 28 DMs go out, and whether to rework the gym ones with the new-year angle",
     "Go on the held first-touch email for Steph Fit Coaching, and the held Intensity Day 9",
-    "Review of Prospector's Sunday lead batch",
-    "Whether to enable Enforce HTTPS on Blueberry Tearooms, and whether to approve or discard the November check-in drafts for Kass PT and Michael Roarty Fitness"
+    "Review of Prospector's Donegal Town target list, and of Sunday's lead batch",
+    "Whether to enable Enforce HTTPS on Blueberry Tearooms, approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness, and say whether the 26 Nov Kass call happened"
    ]
   },
   "prospector": {
@@ -115,18 +115,21 @@
    "role": "Finds leads with no or weak sites",
    "group": "lead",
    "status": "waiting",
-   "last": "29 Nov 06:32",
+   "last": "1 Dec 11:24",
    "acts": [
+    "Re-verified and rebuilt the Donegal Town target list as a spreadsheet: 267 confirmed targets (128 with no website, 49 priority, 78 lower priority, 12 need a check) plus 8 probable. Contact details were found for most of the list.",
     "Sunday batch: 28 fresh leads researched, 19 with email, ready for review",
     "Finished the Tapa Gym email search: no confirmed address found. Remaining channel is phone",
     "Delivered 25 Ireland-wide fitness leads (+14 partials) on 22 Nov, already handed to DMer and Emailer"
    ],
    "queue": [
-    "Sunday lead batch is waiting for Charlie's review",
+    "Donegal Town target list is waiting for Charlie to review and choose who to approach first",
+    "Sunday lead batch is still waiting for Charlie's review",
     "Sunday routine next runs Sun 6 Dec ~6 AM, ready by 10 AM",
     "Ireland-wide, Donegal and neighbours first; fitness → barbers -> salons -> other"
    ],
    "waiting": [
+    "Review of the Donegal Town target list, and who to approach first",
     "Review of the Sunday lead batch (28 fresh leads, 19 with email)"
    ]
   },
@@ -159,10 +162,11 @@
    "role": "Cold first-touch emails",
    "group": "lead",
    "status": "waiting",
-   "last": "30 Nov 13:04",
+   "last": "1 Dec 13:00",
    "acts": [
     "Sent 14 Day-14 finals on 1 Dec, 10:00:32–10:00:39, for the 16 Nov and 17 Nov batches. Those sequences are finished and are on the January restart list.",
     "Sent a client email to Leon at Reform Barbershop on 1 Dec at 10:33:43 (subject: Booking setup for Reform). That is client correspondence, not outreach; Leon is off automated follow-ups.",
+    "Caught-up check at 13:00: all due sends done except the held Steph Fit Coaching first-touch and Intensity Day 9. The four 30 Nov gym finals are on the January restart list. Next due: Day 5s for the 30 Nov first-touches, around 5 Dec.",
     "Sent 9 first-touch gym and PT emails on 30 Nov, 12:51–12:52: Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Youfit Lurgan, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee. Steph Fit Coaching was not sent.",
     "Sent 13 cleaned follow-ups on 30 Nov: Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym (folded Day 9/14s due 1 Dec); MriduYoga, Orlaith's Barber Shop and AAlba Foot Clinic (folded Day 5/9s due 1 Dec); and Day 5s for Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty. Intensity Day 9, Steph first-touch and the remaining Day 14s were not sent.",
     "Sent six first-touch emails on 27 Nov: Creamers Barbershop, Wall St Barber Shop and King & Crew Barbershop at 17:43, then Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty at 18:00",
@@ -171,12 +175,13 @@
    ],
    "queue": [
     "Steph Fit Coaching first-touch email is still held, and Intensity Day 9 is held",
-    "Day 5s for the 30 Nov first-touches are next, due ~4–5 Dec",
+    "Day 5s for the 30 Nov first-touches are next, due around 4–5 Dec",
     "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon",
     "Bar-Strength email follow-up only if a public address is confirmed"
    ],
    "waiting": [
     "Go on the held first-touch email for Steph Fit Coaching, and the held Intensity Day 9",
+    "Whether to delete the old 16 Nov Leon draft in Gmail",
     "Whether Bar-Strength has a public email (do not invent one)"
    ]
   },
@@ -209,8 +214,9 @@
    "role": "Polishes every draft",
    "group": "lead",
    "status": "idle",
-   "last": "30 Nov 12:49",
+   "last": "1 Dec 10:11",
    "acts": [
+    "Lightly tidied Charlie's Reform Barbershop booking email and returned it to Emailer",
     "Cleaned 14 Day 5/9/14 follow-up emails for 1 Dec, average 6.3 before cleaning. Thirteen of those were later sent by Emailer; Intensity Day 9 was held",
     "Cleaned 8 new gym and PT first-touch emails on 30 Nov, average 6.6 before cleaning",
     "Cleaned the first-touch message for T's Barbers in Sligo"
@@ -219,8 +225,7 @@
     "Standing by for rewrites"
    ],
    "waiting": [
-    "Intensity Day 9 is still held",
-    "Steph Fit Coaching first-touch is still held"
+    "Confirm the 19 and 20 Dec visit dates for Reform Barbershop — they fall on a weekend"
    ]
   },
   "onboarder": {
@@ -249,17 +254,19 @@
    "role": "Client site guardian · scouts every client site from onboarding",
    "group": "clients",
    "status": "waiting",
-   "last": "30 Nov 09:27",
+   "last": "1 Dec 10:46",
    "acts": [
+    "Audited the Michael Roarty Fitness and The Blueberry Tearooms sites and wrote a wee-fix list plus a redesign brief for Michael",
     "Scouted all four client sites on 30 Nov. The http-to-https redirect was broken on each; the issues were sent for review",
     "Set up twice-weekly site scouting for all four client sites; first run Thursday, 26 Nov",
     "Monthly check-ins run from 1 Dec"
    ],
    "queue": [
-    "First monthly review Tuesday, 1 Dec ~10 AM"
+    "December check-in drafts for Kass PT and Michael Roarty Fitness are waiting for Charlie"
    ],
    "waiting": [
-    "Approve or discard the November check-in drafts for Kass PT and Michael Roarty Fitness"
+    "Approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
+    "Say whether the 26 Nov Kass call happened"
    ]
   },
   "ledger": {
@@ -331,17 +338,16 @@
    "name": "Claude",
    "role": "Prompt writer",
    "group": "content",
-   "status": "waiting",
-   "last": "23 Nov 17:22",
+   "status": "idle",
+   "last": "1 Dec 11:17",
    "acts": [
+    "Trimmed the Blueberry Tearooms fix prompt to a smaller first round",
     "Told DMer no reusable site template exists, and offered a Nails by Aileen build prompt",
     "Chào Donegal prompts are finished; Charlie is building it in Claude",
     "SEO (keywords, titles, meta, headings, schema, Google Business Profile) now goes into every build prompt"
    ],
    "queue": [],
-   "waiting": [
-    "Nails by Aileen details (services, prices, photos, branding) if a demo build prompt is wanted"
-   ]
+   "waiting": []
   },
   "fixer": {
    "id": "fixer",
@@ -377,6 +383,46 @@
   }
  },
  "ticker": [
+  {
+   "t": "1 Dec 17:24",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "1 Dec 13:00",
+   "who": "Emailer",
+   "text": "Caught-up check: all due sends done except the held Steph Fit Coaching first-touch and Intensity Day 9. Next: Day 5s for the 30 Nov first-touches, due around 5 Dec."
+  },
+  {
+   "t": "1 Dec 11:24",
+   "who": "Prospector",
+   "text": "Re-verified and rebuilt the Donegal Town target list as a spreadsheet: 267 confirmed targets, plus 8 probable, ready for Charlie to choose who to approach first."
+  },
+  {
+   "t": "1 Dec 11:17",
+   "who": "Claude",
+   "text": "Trimmed the Blueberry Tearooms fix prompt to a smaller first round."
+  },
+  {
+   "t": "1 Dec 10:46",
+   "who": "Keeper",
+   "text": "Audited the Michael Roarty Fitness and The Blueberry Tearooms sites and wrote a wee-fix list plus a redesign brief for Michael."
+  },
+  {
+   "t": "1 Dec 10:33",
+   "who": "Emailer",
+   "text": "Sent a client email to Reform Barbershop about booking setup. That is not outreach; Leon is off automated follow-ups."
+  },
+  {
+   "t": "1 Dec 10:11",
+   "who": "Cleaner",
+   "text": "Lightly tidied Charlie's Reform Barbershop booking email and returned it to Emailer."
+  },
+  {
+   "t": "1 Dec 10:00",
+   "who": "Emailer",
+   "text": "Sent 14 Day-14 finals for the 16 Nov and 17 Nov batches. Those sequences are finished and are on the January restart list."
+  },
   {
    "t": "1 Dec 09:23",
    "who": "Chief",
