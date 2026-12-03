@@ -1,10 +1,10 @@
 {
- "asOf": "3 Dec 2026, 09:24 Dublin",
- "asOfISO": "2026-12-03T09:24+00:00",
+ "asOf": "3 Dec 2026, 17:15 Dublin",
+ "asOfISO": "2026-12-03T17:15+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-03T09:24:00+00:00"
+  "agents": "2026-12-03T17:15:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,7 +86,7 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "3 Dec 09:24",
+   "last": "3 Dec 17:15",
    "acts": [
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
@@ -254,8 +254,9 @@
    "role": "Client site guardian · scouts every client site from onboarding",
    "group": "clients",
    "status": "waiting",
-   "last": "1 Dec 10:46",
+   "last": "3 Dec 09:25",
    "acts": [
+    "Scouted all four client sites on 3 Dec: all up, certificates fine, no new issues",
     "Audited the Michael Roarty Fitness and The Blueberry Tearooms sites and wrote a wee-fix list plus a redesign brief for Michael",
     "Scouted all four client sites on 30 Nov. The http-to-https redirect was broken on each; the issues were sent for review",
     "Set up twice-weekly site scouting for all four client sites; first run Thursday, 26 Nov",
@@ -383,6 +384,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "3 Dec 17:15",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "3 Dec 09:25",
+   "who": "Keeper",
+   "text": "Scouted all four client sites: all up, certificates fine, no new issues."
+  },
   {
    "t": "3 Dec 09:24",
    "who": "Chief",
