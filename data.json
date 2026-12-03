@@ -1,10 +1,10 @@
 {
- "asOf": "2 Dec 2026, 09:25 Dublin",
- "asOfISO": "2026-12-02T09:25+00:00",
+ "asOf": "3 Dec 2026, 09:24 Dublin",
+ "asOfISO": "2026-12-03T09:24+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
-  "tracker": "2026-12-02 ~08:55 Europe/Dublin",
-  "agents": "2026-12-02T09:24:00+00:00"
+  "tracker": "2026-12-03 ~08:55 Europe/Dublin",
+  "agents": "2026-12-03T09:24:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,7 +86,7 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "2 Dec 09:24",
+   "last": "3 Dec 09:24",
    "acts": [
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
@@ -275,9 +275,9 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "2 Dec 09:01",
+   "last": "3 Dec 09:04",
    "acts": [
-    "Completed the 2 Dec daily finance check. Live Stripe still has no charges, customers, subscriptions, invoices or balance. Payment links are unchanged. No new payment notifications.",
+    "Completed the 3 Dec daily finance check. Live Stripe still has no charges, customers, subscriptions, invoices or balance. Leon has not subscribed. Payment links are unchanged. No new payment notifications.",
     "Payment links for Chào Donegal and Don Maguire Fitness are live and waiting"
    ],
    "queue": [],
@@ -383,6 +383,21 @@
   }
  },
  "ticker": [
+  {
+   "t": "3 Dec 09:24",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "3 Dec 09:04",
+   "who": "Ledger",
+   "text": "Daily finance check done. Live Stripe still has no charges, customers, subscriptions, invoices or balance. Leon has not subscribed, and there is no new payment activity."
+  },
+  {
+   "t": "2 Dec 17:17",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
   {
    "t": "2 Dec 09:24",
    "who": "Chief",
