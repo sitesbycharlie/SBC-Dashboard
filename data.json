@@ -1,10 +1,10 @@
 {
- "asOf": "8 Dec 2026, 09:17 Dublin",
- "asOfISO": "2026-12-08T09:17+00:00",
+ "asOf": "9 Dec 2026, 09:17 Dublin",
+ "asOfISO": "2026-12-09T09:17+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-08T09:17:00+00:00"
+  "agents": "2026-12-09T09:17:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,7 +86,7 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "8 Dec 09:17",
+   "last": "9 Dec 09:17",
    "acts": [
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
@@ -283,7 +283,7 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "8 Dec 09:02",
+   "last": "9 Dec 09:01",
    "acts": [
     "Ran the daily Stripe check. No new client payments, subscriptions, or overdue items to escalate.",
     "Created three website design payment links for a client and switched off their old setup-plus-monthly link",
@@ -392,6 +392,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "9 Dec 09:17",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in."
+  },
+  {
+   "t": "9 Dec 09:01",
+   "who": "Ledger",
+   "text": "Daily Stripe check done. No new client payments, subscriptions, or overdue items to escalate."
+  },
   {
    "t": "8 Dec 09:17",
    "who": "Chief",
