@@ -1,8 +1,8 @@
 {
- "asOf": "10 Dec 2026, 17:22 Dublin",
- "asOfISO": "2026-12-10T17:22+00:00",
+ "asOf": "10 Dec 2026, 23:21 Dublin",
+ "asOfISO": "2026-12-10T23:21+00:00",
  "sources": {
-  "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
+  "crm": "CRM canvas 7a235316 (tmp)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
   "agents": "2026-12-10T17:20:00+00:00"
  },
@@ -98,14 +98,14 @@
     "Logged four Instagram DMs Charlie sent himself on 29 Nov: Lucy Ward Coaching, Love in Motion, Mel C Coaching, and Beauty By Tori"
    ],
    "queue": [
-    "Decide on the held Steph Fit Coaching first-touch and the Intensity Fitness Day 9, and whether to drop Youfit Lurgan",
+    "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
     "Approve which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
     "Approve the 16 first-touch emails from the 6 Dec prospect batch",
     "Review this week's 25-lead list from Prospector",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness"
    ],
    "waiting": [
-    "A decision on the held Steph Fit Coaching first-touch, the held Intensity Fitness Day 9, and whether to drop Youfit Lurgan",
+    "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
     "Approval on which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
     "Approval on the 16 first-touch emails from the 6 Dec prospect batch",
     "Review of this week's 25-lead list from Prospector",
@@ -179,13 +179,13 @@
     "Sent a follow-up email to The Burn Studio at 16:30 on 24 Nov, re-sharing the website concepts link after the Sunday meeting"
    ],
    "queue": [
-    "Steph Fit Coaching first-touch and Intensity Fitness Day 9 are still held",
+    "Steph Fit Coaching and Intensity Fitness are DNC (Charlie, 10 Dec). Their held drafts are never sent",
     "16 first-touch emails from the 6 Dec prospect batch wait until DMer's DMs go out",
     "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon",
     "Bar-Strength email follow-up only if a public address is confirmed"
    ],
    "waiting": [
-    "Decide on the held Steph Fit Coaching first-touch and the Intensity Fitness Day 9",
+    "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
     "Keep, cut or change the 16 first-touch emails from the 6 Dec prospect batch, which wait until DMer's DMs go out"
    ]
   },
@@ -207,12 +207,10 @@
    ],
    "queue": [
     "Day 14 finals for the 30 Nov gym and PT batch are due Sun 13 Dec",
-    "Youfit Lurgan is held pending a decision on whether to drop",
-    "Steph Fit Coaching first-touch is still held, and Intensity Day 9 is held"
+    "Youfit Lurgan is dropped (Charlie, 10 Dec). No further follow-ups",
+    "Steph Fit Coaching and Intensity Fitness are DNC. Their held drafts are never sent"
    ],
-   "waiting": [
-    "Decide on dropping Youfit Lurgan"
-   ]
+   "waiting": []
   },
   "cleaner": {
    "id": "cleaner",
@@ -394,6 +392,11 @@
   }
  },
  "ticker": [
+  {
+   "t": "10 Dec 23:30",
+   "who": "Chief",
+   "text": "Logged a new takeaway opportunity (Thai Anne). Steph Fit Coaching and Intensity Fitness are now do-not-contact, Youfit Lurgan is dropped, and the barber and beauty Day 14s await Charlie's decision."
+  },
   {
    "t": "10 Dec 17:20",
    "who": "Chief",
@@ -1281,7 +1284,7 @@
    "name": "Intensity Fitness",
    "category": "Gym",
    "county": "Donegal",
-   "stage": "Contacted",
+   "stage": "Lost",
    "channel": "Email",
    "fitness": true
   },
@@ -1776,7 +1779,7 @@
    "name": "Steph Fit Coaching",
    "category": "Online coach / PT",
    "county": "Sligo",
-   "stage": "Contacted",
+   "stage": "Lost",
    "channel": "Instagram",
    "fitness": true
   },
@@ -2128,7 +2131,7 @@
    "name": "Youfit Lurgan",
    "category": "Gym / coaching",
    "county": "Armagh",
-   "stage": "Contacted",
+   "stage": "Lost",
    "channel": "Email",
    "fitness": true
   },
@@ -2456,10 +2459,10 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-23",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 27 Nov, not sent",
-   "next": "Day 5 due 27 Nov was still unsent. Day 9 (due 1 Dec) was held and not sent on 30 Nov. Day 14 due 6 Dec.",
-   "response": "No reply",
+   "stage": "Sequence ended",
+   "overdue": "",
+   "next": "First-touch email sent 23 Nov 2026. DNC (do not contact) per Charlie, 10 Dec 2026. Removed from the pipeline and all sequences. Held drafts are never sent.",
+   "response": "Sequence ended",
    "fitness": true
   },
   {
@@ -2518,7 +2521,7 @@
    "first": "2026-11-27",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 17:43:36 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:35 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2530,7 +2533,7 @@
    "first": "2026-11-27",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 17:43:46 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:41 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2542,7 +2545,7 @@
    "first": "2026-11-27",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 17:43:52 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:46 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2554,7 +2557,7 @@
    "first": "2026-11-27",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 18:00:19 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:52 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2566,7 +2569,7 @@
    "first": "2026-11-27",
    "stage": "Day 5 sent",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 18:00:25 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:01:58 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2578,7 +2581,7 @@
    "first": "2026-11-27",
    "stage": "Day 1 first touch",
    "overdue": "",
-   "next": "First-touch email sent 27 Nov 2026, 18:00:29 Europe/Dublin by Emailer. Day 5 follow-up sent 30 Nov 2026, 13:02:04 Europe/Dublin by Emailer, as a reply in the original thread. No reply yet. Day 9 due 5 Dec, Day 14 due 10 Dec.",
+   "next": "First-touch sent 27 Nov and Day 5 sent 30 Nov by Emailer. Day 9 was never sent. Day 14 final is awaiting Charlie's decision (10 Dec): one combined Day 14, or drop. Nothing drafted.",
    "response": "No reply",
    "fitness": false
   },
@@ -2612,10 +2615,10 @@
    "county": "Armagh",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 held 4 Dec: a live site was found, so Charlie should decide whether to drop. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
-   "response": "No reply",
+   "stage": "Sequence ended",
+   "overdue": "",
+   "next": "First-touch email sent 30 Nov 2026 by Emailer. DROPPED on Charlie's decision, 10 Dec 2026 (a live site exists). Closed, no further follow-ups.",
+   "response": "Sequence ended",
    "fitness": true
   },
   {
@@ -4004,7 +4007,7 @@
    "name": "Steph Fit Coaching",
    "action": "First-touch email, 2–3 days after the DM",
    "fitness": true,
-   "status": "Pending approval",
+   "status": "Dropped. DNC (Charlie, 10 Dec)",
    "warm": false
   },
   {
@@ -4488,6 +4491,16 @@
    "value": "No fee documented in the CRM (site was complimentary)",
    "next": "Leon to send back the info sheet. A Friday meeting is being arranged (Chief's notes, not in the CRM yet)",
    "owner": "Charlie"
+  },
+  {
+   "name": "Thai Anne (takeaway)",
+   "tier": "active",
+   "open": true,
+   "stage": "Opportunity",
+   "services": "Takeaway website",
+   "value": "Three options on the table: a build fee (probably €250, unconfirmed), €25/mo for 12 months, or €500 for the year",
+   "next": "Charlie visits in the next 1–2 days. Payment by Stripe link (Ledger) or cash. Nothing sent or paid yet",
+   "owner": "Charlie · Ledger on the Stripe link once the option is chosen"
   }
  ],
  "visits": [
@@ -4508,6 +4521,15 @@
    "purpose": "Charlie may call in",
    "status": "Planned",
    "notes": "Linked to the existing DT Fitness opportunity. Charlie may call in today (Mon 23 Nov) or on Wed 25 Nov."
+  },
+  {
+   "business": "Thai Anne (takeaway)",
+   "opportunity": "Thai Anne (takeaway)",
+   "opportunityId": "opp-thaianne",
+   "targetDay": "Fri 11 or Sat 12 Dec 2026 (next 1–2 days)",
+   "purpose": "In-person visit to pitch the website: build fee (probably €250, unconfirmed), or €25/month for 12 months, or €500 for the year",
+   "status": "Planned",
+   "notes": "Logged 10 Dec 2026 from Charlie's call. Payment by Stripe link via Ledger, or cash."
   }
  ],
  "visitsNote": "More drop-in targets around town will be added as Charlie names them.",
@@ -4515,7 +4537,7 @@
   "mrr": 125,
   "arr": 1500,
   "stripeCollected": 0,
-  "potentialMrr": 614,
+  "potentialMrr": 639,
   "setupCollected": 550,
   "monthlyCosts": 8.15,
   "breakdown": [
@@ -4575,6 +4597,13 @@
     "monthly": 50,
     "freeMonths": 0,
     "year1": 600
+   },
+   {
+    "name": "Thai Anne (takeaway)",
+    "setup": 0,
+    "monthly": 25,
+    "freeMonths": 0,
+    "year1": 300
    }
   ],
   "note": "Contracted MRR is agreed terms, not cash collected. Clients pay by Revolut and invoice, so Stripe isn't the record yet. Monthly costs are recurring receipts only (domains and Google AI Plus). Year-one cash is setup plus the paid months after any free period."
