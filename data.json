@@ -1,10 +1,10 @@
 {
- "asOf": "9 Dec 2026, 09:17 Dublin",
- "asOfISO": "2026-12-09T09:17+00:00",
+ "asOf": "10 Dec 2026, 09:20 Dublin",
+ "asOfISO": "2026-12-10T09:20+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-09T09:17:00+00:00"
+  "agents": "2026-12-10T09:20:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "9 Dec 09:17",
+   "last": "10 Dec 09:20",
    "acts": [
+    "Logged 8 Day 5 catch-up follow-ups sent 9 Dec, 18:34–18:35 by Emailer, for the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee). Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent.",
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
     "Logged Leon / Reform's 1 Dec 10:33:43 'Booking setup for Reform' email as client correspondence, not outreach. Leon is off automated follow-ups.",
@@ -97,14 +98,14 @@
     "Logged four Instagram DMs Charlie sent himself on 29 Nov: Lucy Ward Coaching, Love in Motion, Mel C Coaching, and Beauty By Tori"
    ],
    "queue": [
-    "Approve the 10 emails in the 5 Dec pack (eight Day 5 follow-ups for the 30 Nov gym and PT batch, plus the Steph Fit Coaching first-touch and the Intensity Fitness Day 9), and decide whether to drop Youfit Lurgan",
+    "Decide on the held Steph Fit Coaching first-touch and the Intensity Fitness Day 9, and whether to drop Youfit Lurgan",
     "Approve which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
     "Approve the 16 first-touch emails from the 6 Dec prospect batch",
     "Review this week's 25-lead list from Prospector",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness"
    ],
    "waiting": [
-    "Approval on the 10 emails in the 5 Dec pack, and a decision on dropping Youfit Lurgan",
+    "A decision on the held Steph Fit Coaching first-touch, the held Intensity Fitness Day 9, and whether to drop Youfit Lurgan",
     "Approval on which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
     "Approval on the 16 first-touch emails from the 6 Dec prospect batch",
     "Review of this week's 25-lead list from Prospector",
@@ -166,8 +167,9 @@
    "role": "Cold first-touch emails",
    "group": "lead",
    "status": "waiting",
-   "last": "5 Dec 09:20",
+   "last": "9 Dec 18:36",
    "acts": [
+    "Sent the 8 approved Day 5 follow-ups on 9 Dec, 18:34–18:35, to the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee), each as a reply on its own 30 Nov thread. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent.",
     "Compiled the 5 Dec approval pack: eight Day 5 follow-ups for the 30 Nov gym and PT batch, plus the Steph Fit Coaching first-touch and the Intensity Fitness Day 9. Youfit Lurgan was flagged and held because a live site was found after the first-touch went out. Nothing sent.",
     "Sent 14 Day-14 finals on 1 Dec, 10:00:32–10:00:39, for the 16 Nov and 17 Nov batches. Those sequences are finished and are on the January restart list.",
     "Sent a client email to Leon at Reform Barbershop on 1 Dec at 10:33:43 (subject: Booking setup for Reform). That is client correspondence, not outreach; Leon is off automated follow-ups.",
@@ -177,14 +179,14 @@
     "Sent a follow-up email to The Burn Studio at 16:30 on 24 Nov, re-sharing the website concepts link after the Sunday meeting"
    ],
    "queue": [
-    "The 10 emails in the 5 Dec pack are waiting for approval; Youfit Lurgan is held pending a decision on whether to drop",
-    "16 first-touch emails from the 6 Dec prospect batch were cleaned and are waiting for approval",
+    "Steph Fit Coaching first-touch and Intensity Fitness Day 9 are still held",
+    "16 first-touch emails from the 6 Dec prospect batch wait until DMer's DMs go out",
     "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon",
     "Bar-Strength email follow-up only if a public address is confirmed"
    ],
    "waiting": [
-    "Approve the 10 emails in the 5 Dec pack; decide whether to drop Youfit Lurgan from the sequence",
-    "Whether Bar-Strength has a public email (do not invent one)"
+    "Decide on the held Steph Fit Coaching first-touch and the Intensity Fitness Day 9",
+    "Keep, cut or change the 16 first-touch emails from the 6 Dec prospect batch, which wait until DMer's DMs go out"
    ]
   },
   "chaser": {
@@ -193,8 +195,9 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "4 Dec 09:10",
+   "last": "10 Dec 09:05",
    "acts": [
+    "10 Dec: the 8 follow-ups for the 30 Nov gym and PT batch went out on 9 Dec evening as the catch-up (late Day 5, Day 9 folded in): Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee. No replies or bounces. Day 14 finals are due Sun 13 Dec.",
     "4 Dec: no replies or bounces. Eight Day 5 follow-ups for the 30 Nov gym and PT batch were cleaned by Cleaner and are on cards for Charlie (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee). Youfit Lurgan is held. Chaser sent nothing.",
     "The 14 Day-14 finals for the 16 Nov and 17 Nov batches were sent by Emailer on 1 Dec, 10:00:32–10:00:39. Those sequences are finished and are on the January restart list, with the four gyms whose finals went out 30 Nov. Chaser sent nothing today. Leon / Reform is off automated follow-ups.",
     "Daily check 1 Dec: no replies or bounces. Emailer sent the four gym finals (Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym) on 30 Nov, so those sequences are ended and the old 25 Nov gym Day 9 cards must not be sent. Emailer also sent Day 5s for the six barber and beauty prospects from 27 Nov. Chaser sent nothing.",
@@ -203,14 +206,12 @@
     "Sent four approved follow-ups on 23 Nov: Donegal Denture Clinic, Limitless, O'Flaherty Fitness and Pure Grit"
    ],
    "queue": [
-    "Eight Day 5 follow-ups for the 30 Nov gym and PT batch are on cards for Charlie; Youfit Lurgan is held pending a decision on whether to drop",
-    "Bin any leftover 16 and 17 Nov Day 14 cards; those finals already went out 1 Dec and those sequences are on the January restart list",
+    "Day 14 finals for the 30 Nov gym and PT batch are due Sun 13 Dec",
+    "Youfit Lurgan is held pending a decision on whether to drop",
     "Steph Fit Coaching first-touch is still held, and Intensity Day 9 is held"
    ],
    "waiting": [
-    "Approve the 8 Day 5 cards (one channel per prospect; DMs also waiting)",
-    "Decide on dropping Youfit Lurgan",
-    "Bin any leftover 16 and 17 Nov Day 14 cards (those finals already went out 1 Dec)"
+    "Decide on dropping Youfit Lurgan"
    ]
   },
   "cleaner": {
@@ -283,7 +284,7 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "9 Dec 09:01",
+   "last": "10 Dec 08:56",
    "acts": [
     "Ran the daily Stripe check. No new client payments, subscriptions, or overdue items to escalate.",
     "Created three website design payment links for a client and switched off their old setup-plus-monthly link",
@@ -392,6 +393,26 @@
   }
  },
  "ticker": [
+  {
+   "t": "10 Dec 09:20",
+   "who": "Chief",
+   "text": "Logged 8 Day 5 catch-up follow-ups sent 9 Dec evening for the 30 Nov gym and PT batch."
+  },
+  {
+   "t": "10 Dec 09:05",
+   "who": "Chaser",
+   "text": "The 8 follow-ups for the 30 Nov gym and PT batch went out on 9 Dec evening as the catch-up. No replies or bounces. Day 14 finals are due Sun 13 Dec."
+  },
+  {
+   "t": "10 Dec 08:56",
+   "who": "Ledger",
+   "text": "Daily Stripe check done. No new client payments, subscriptions, or overdue items to escalate."
+  },
+  {
+   "t": "9 Dec 18:36",
+   "who": "Emailer",
+   "text": "Sent the 8 approved Day 5 follow-ups to the 30 Nov gym and PT batch, each as a reply on its own 30 Nov thread. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent."
+  },
   {
    "t": "9 Dec 09:17",
    "who": "Chief",
@@ -2412,9 +2433,9 @@
    "county": "Donegal",
    "channel": "Email",
    "first": "2026-11-23",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026, 12:51:46 Europe/Dublin by Emailer, after the 23 Nov Instagram DM. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. A further DM follow-up is due ~2–3 Dec only if wanted; she already had the 23 Nov DM.",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:34:52 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in), after the 23 Nov Instagram DM and the 30 Nov first-touch email. No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2556,9 +2577,9 @@
    "county": "Tyrone",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:02 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2568,9 +2589,9 @@
    "county": "Longford",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:09 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2592,9 +2613,9 @@
    "county": "Kildare",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:11 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2604,9 +2625,9 @@
    "county": "Mayo",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. Directory-sourced address; slightly higher bounce risk. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:18 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). Directory-sourced address; slightly higher bounce risk. No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2616,9 +2637,9 @@
    "county": "Mayo",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:24 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2628,9 +2649,9 @@
    "county": "Westmeath",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:26 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   },
@@ -2640,14 +2661,78 @@
    "county": "Kerry",
    "channel": "Email",
    "first": "2026-11-30",
-   "stage": "Day 1 first touch",
-   "overdue": "Day 5 was due 4 Dec, not sent",
-   "next": "Email Day 1 sent 30 Nov 2026 Europe/Dublin by Emailer. Directory-sourced address; slightly higher bounce risk. No reply yet. Day 5 follow-up cleaned 4 Dec and on a card for Charlie; not yet sent. Day 9 due 8 Dec, Day 14 due 13 Dec. DM follow-up due ~2–3 Dec (recast from Sunday's 28-DM batch, not a second first-touch).",
+   "stage": "Day 5 sent",
+   "overdue": "",
+   "next": "Catch-up sent 9 Dec 2026, 18:35:29 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). Directory-sourced address; slightly higher bounce risk. No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
   }
  ],
  "history": [
+  {
+   "date": "2026-12-09",
+   "name": "Aoife McGill Personal Training",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Charles Boxing Fitness",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Midlands Strength",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Industrial Fitness Newbridge",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Croílár Studios",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "DM Fitness & Health",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Smart Fitness Athlone",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-09",
+   "name": "Hercules Gym Tralee",
+   "channel": "Email",
+   "type": "Follow-up (Day 5)",
+   "angle": "Day 5 follow-up — catch-up, Day 9 folded in",
+   "outcome": "No reply"
+  },
   {
    "date": "2026-12-01",
    "name": "JDV Buncrana",
@@ -3473,7 +3558,7 @@
   },
   {
    "label": "30 Nov first-touch (9)",
-   "detail": "Emailer sent nine first-touch gym and PT emails on 30 Nov, 12:51–12:52: Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Youfit Lurgan, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee. Steph Fit Coaching was not sent. The 5 Dec approval pack has eight Day 5 follow-ups for that batch, plus the Steph first-touch and the Intensity Fitness Day 9, waiting on Charlie; Youfit Lurgan is held pending a decision on whether to drop (a live site was found). Nothing from that pack has been sent. Day 9 due 8 Dec, Day 14 due 13 Dec."
+   "detail": "Emailer sent nine first-touch gym and PT emails on 30 Nov, 12:51–12:52: Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Youfit Lurgan, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee. Steph Fit Coaching was not sent. On 9 Dec, 18:34–18:35, Emailer sent the 8 approved Day 5 follow-ups as the catch-up (late Day 5, Day 9 folded in), each as a reply on its own 30 Nov thread. Youfit Lurgan was not in that send and is held pending a decision on whether to drop. No replies or bounces. Day 14 finals are due Sun 13 Dec."
   },
   {
    "label": "6 Dec prospect batch (25 DMs + 16 emails)",
@@ -3492,11 +3577,11 @@
  "outreach": {
   "dmsThisWeek": 0,
   "dmTarget": 25,
-  "emailsThisWeek": 0,
+  "emailsThisWeek": 8,
   "emailsLastWeek": 37,
   "thisWeekLabel": "w/c 7 Dec",
   "lastWeekLabel": "30–1 Dec",
-  "note": "This week (w/c 30 Nov): Emailer sent 9 first-touch gym and PT emails on 30 Nov, 12:51–12:52 (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Youfit Lurgan, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee; Steph Fit Coaching was not sent), then 13 cleaned follow-ups (four folded gym Day 9/14s, three folded Day 5/9s, and six Day 5s due 1 Dec, sent a day early). On 1 Dec, 10:00:32–10:00:39, Emailer sent 14 Day-14 finals for the 16 Nov and 17 Nov batches. Those 14 sequences are finished and are on the January restart list, as are the four gyms whose finals went out 30 Nov (Limitless, O'Flaherty, Pure Grit and Fitsquad). A client email to Leon at Reform Barbershop ('Booking setup for Reform') was sent 1 Dec 10:33:43; that is client correspondence, not outreach, and Leon is off automated follow-ups. Intensity Day 9 was held and not sent. Waiting on Charlie: which of Sunday's 28 DMs go out, the held first-touch email for Steph Fit Coaching, and the held Intensity Day 9. Next due: Day 5s for the 30 Nov first-touches, ~4–5 Dec. Last week (w/c 23 Nov): 8 of 25 Instagram DMs confirmed sent — four on 23 Nov (Aoife McGill, Steph Fit, Bar-Strength and Zoee Feeney) and four Charlie sent himself on the evening of 29 Nov (Lucy Ward Coaching, Love in Motion, Mel C Coaching and Beauty By Tori). Cold replies last week: 1 (Zoee Feeney Fitness, 23 Nov; not now, warm for later; her email and Day 5, 9 and 14 follow-ups stay cancelled). Earlier last week: six first-touch emails on 27 Nov (Creamers Barbershop, Wall St Barber Shop and King & Crew at 17:43, then Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty at 18:00), a Burn Studio concepts follow-up at 16:30 on 24 Nov, nine Chaser catch-ups for the 16 Nov batch around 13:43 on 24 Nov, and four Chaser follow-ups plus four first-touches on 23 Nov. The T's Barbers first-touch bounced and is not counted as delivered. T's Barbers Facebook or Booksy message is still waiting for approval. Don Maguire's commitment target of Friday, 27 Nov has passed with no new check-in confirming it."
+  "note": "This week (w/c 7 Dec): Emailer sent 8 approved Day 5 follow-ups on 9 Dec, 18:34–18:35, to the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee), each as a reply on its own 30 Nov thread. That catch-up was a late Day 5 with Day 9 folded in. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent. No replies or bounces. Day 14 finals for that batch are due Sun 13 Dec. Waiting on Charlie: a decision on the held Steph Fit Coaching first-touch and the held Intensity Fitness Day 9, whether to drop Youfit Lurgan, which of the 25 new first-touch DMs from the 6 Dec batch go out and who sends them, and the 16 first-touch emails from that batch. Last week (w/c 30 Nov): Emailer sent 9 first-touch gym and PT emails on 30 Nov, 12:51–12:52, then 13 cleaned follow-ups. On 1 Dec, 10:00:32–10:00:39, Emailer sent 14 Day-14 finals for the 16 Nov and 17 Nov batches. Those 14 sequences are finished and are on the January restart list, as are the four gyms whose finals went out 30 Nov (Limitless, O'Flaherty, Pure Grit and Fitsquad). A client email to Leon at Reform Barbershop ('Booking setup for Reform') was sent 1 Dec 10:33:43; that is client correspondence, not outreach, and Leon is off automated follow-ups."
  },
  "sendPlanWeek": "Mon 23 – Fri 27 Nov",
  "sendPlanTarget": 79,
