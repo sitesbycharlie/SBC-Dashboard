@@ -1,10 +1,10 @@
 {
- "asOf": "11 Dec 2026, 09:22 Dublin",
- "asOfISO": "2026-12-11T09:22+00:00",
+ "asOf": "11 Dec 2026, 17:23 Dublin",
+ "asOfISO": "2026-12-11T17:23+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-11T09:20:00+00:00"
+  "agents": "2026-12-11T17:20:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "11 Dec 09:20",
+   "last": "11 Dec 17:20",
    "acts": [
+    "Logged 19 approved first-touch emails sent 11 Dec, 13:59–14:00 by Emailer, from the 6 Dec prospect batch, into the CRM. Vertical Fitness Sligo was held back. Twice-daily Mission Control refresh from every bot's latest check-in.",
     "Logged 8 Day 5 catch-up follow-ups sent 9 Dec, 18:34–18:35 by Emailer, for the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee). Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent.",
     "Twice-daily Mission Control refresh from every bot's latest check-in",
     "Logged 14 Day-14 finals sent 1 Dec, 10:00:32–10:00:39 by Emailer, and moved those sequences, plus the four 30 Nov gym finals, onto the January restart list.",
@@ -100,14 +101,12 @@
    "queue": [
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
     "Approve which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
-    "Approve the 16 first-touch emails from the 6 Dec prospect batch",
     "Review this week's 25-lead list from Prospector",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness"
    ],
    "waiting": [
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
     "Approval on which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them",
-    "Approval on the 16 first-touch emails from the 6 Dec prospect batch",
     "Review of this week's 25-lead list from Prospector",
     "Whether to enable Enforce HTTPS on Blueberry Tearooms, approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness, and say whether the 26 Nov Kass call happened"
    ]
@@ -167,9 +166,10 @@
    "name": "Emailer",
    "role": "Cold first-touch emails",
    "group": "lead",
-   "status": "waiting",
-   "last": "9 Dec 18:36",
+   "status": "idle",
+   "last": "11 Dec 14:01",
    "acts": [
+    "Sent 19 approved first-touch emails on 11 Dec, 13:59–14:00, from the 6 Dec prospect batch: Hybrid Training Facility, KFitt Athletic, Mi.Fitness, Legacy Performance, Munster Pro Fitness, Ronnie Walsh Fitness, Club Active Mullingar, Ridha's Barbers, The Barberhood, d'Barbers, Fir Barbers, Illyrian Barber, Black Scorpion Barber, Dias Barber Shop, Classic Barbers, Mr J's Barber Shop, The Manor Barbers, Morgan For Men and Naas Kickboxing and Fitness. Vertical Fitness Sligo was held back as Charlie asked. None of the 19 had been emailed before.",
     "Sent the 8 approved Day 5 follow-ups on 9 Dec, 18:34–18:35, to the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee), each as a reply on its own 30 Nov thread. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent.",
     "Compiled the 5 Dec approval pack: eight Day 5 follow-ups for the 30 Nov gym and PT batch, plus the Steph Fit Coaching first-touch and the Intensity Fitness Day 9. Youfit Lurgan was flagged and held because a live site was found after the first-touch went out. Nothing sent.",
     "Sent 14 Day-14 finals on 1 Dec, 10:00:32–10:00:39, for the 16 Nov and 17 Nov batches. Those sequences are finished and are on the January restart list.",
@@ -180,15 +180,13 @@
     "Sent a follow-up email to The Burn Studio at 16:30 on 24 Nov, re-sharing the website concepts link after the Sunday meeting"
    ],
    "queue": [
+    "Day 5 follow-ups for the 19 first-touch emails sent 11 Dec are due Wed 16 Dec",
+    "Vertical Fitness Sligo was held back as Charlie asked and was not emailed",
+    "Day 14 finals for the 8 active 30 Nov gyms are due Sun 13 Dec",
     "Steph Fit Coaching and Intensity Fitness are DNC (Charlie, 10 Dec). Their held drafts are never sent",
-    "16 first-touch emails from the 6 Dec prospect batch wait until DMer's DMs go out",
-    "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon",
-    "Bar-Strength email follow-up only if a public address is confirmed"
+    "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon"
    ],
-   "waiting": [
-    "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
-    "Keep, cut or change the 16 first-touch emails from the 6 Dec prospect batch, which wait until DMer's DMs go out"
-   ]
+   "waiting": []
   },
   "chaser": {
    "id": "chaser",
@@ -395,6 +393,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "11 Dec 17:20",
+   "who": "Chief",
+   "text": "Logged 19 approved first-touch emails sent 11 Dec afternoon from the 6 Dec prospect batch. Vertical Fitness Sligo was held back."
+  },
+  {
+   "t": "11 Dec 14:01",
+   "who": "Emailer",
+   "text": "Sent 19 approved first-touch emails from the 6 Dec prospect batch, 13:59 to 14:00. Vertical Fitness Sligo was held back as Charlie asked."
+  },
   {
    "t": "11 Dec 09:20",
    "who": "Chief",
@@ -2197,6 +2205,147 @@
    "stage": "Contacted",
    "channel": "Email",
    "fitness": true
+  },
+  {
+   "name": "Hybrid Training Facility",
+   "category": "Gym / PT",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "KFitt Athletic",
+   "category": "Gym / performance",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Mi.Fitness",
+   "category": "Gym / boutique studio",
+   "county": "Cork",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Legacy Performance",
+   "category": "Gym / small-group training",
+   "county": "Galway",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Munster Pro Fitness",
+   "category": "Gym",
+   "county": "Limerick",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Ronnie Walsh Fitness",
+   "category": "Gym / PT",
+   "county": "Meath",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Club Active Mullingar",
+   "category": "Gym",
+   "county": "Westmeath",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
+  },
+  {
+   "name": "Ridha's Barbers",
+   "category": "Barber",
+   "county": "Donegal",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "The Barberhood",
+   "category": "Barber",
+   "county": "Cork",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "d'Barbers",
+   "category": "Barber",
+   "county": "Cork",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Fir Barbers",
+   "category": "Barber",
+   "county": "Meath",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Illyrian Barber",
+   "category": "Barber",
+   "county": "Waterford",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Black Scorpion Barber",
+   "category": "Barber",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Dias Barber Shop",
+   "category": "Barber",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Classic Barbers",
+   "category": "Barber",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Mr J's Barber Shop",
+   "category": "Barber",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "The Manor Barbers",
+   "category": "Barber",
+   "county": "Kerry",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Morgan For Men",
+   "category": "Barber",
+   "county": "Unknown",
+   "stage": "Contacted",
+   "channel": "Email"
+  },
+  {
+   "name": "Naas Kickboxing and Fitness",
+   "category": "Kickboxing / gym",
+   "county": "Kildare",
+   "stage": "Contacted",
+   "channel": "Email",
+   "fitness": true
   }
  ],
  "sequences": [
@@ -2703,9 +2852,389 @@
    "next": "Catch-up sent 9 Dec 2026, 18:35:29 Europe/Dublin by Emailer, as a reply in the original thread (late Day 5, Day 9 folded in). Directory-sourced address; slightly higher bounce risk. No reply yet. Next and last is the Day 14 final, due Sun 13 Dec.",
    "response": "No reply",
    "fitness": true
+  },
+  {
+   "name": "Hybrid Training Facility",
+   "category": "Gym / PT",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "KFitt Athletic",
+   "category": "Gym / performance",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Mi.Fitness",
+   "category": "Gym / boutique studio",
+   "county": "Cork",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Legacy Performance",
+   "category": "Gym / small-group training",
+   "county": "Galway",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Munster Pro Fitness",
+   "category": "Gym",
+   "county": "Limerick",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Ronnie Walsh Fitness",
+   "category": "Gym / PT",
+   "county": "Meath",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Club Active Mullingar",
+   "category": "Gym",
+   "county": "Westmeath",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
+  },
+  {
+   "name": "Ridha's Barbers",
+   "category": "Barber",
+   "county": "Donegal",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "The Barberhood",
+   "category": "Barber",
+   "county": "Cork",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "d'Barbers",
+   "category": "Barber",
+   "county": "Cork",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Fir Barbers",
+   "category": "Barber",
+   "county": "Meath",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Illyrian Barber",
+   "category": "Barber",
+   "county": "Waterford",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Black Scorpion Barber",
+   "category": "Barber",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Dias Barber Shop",
+   "category": "Barber",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Classic Barbers",
+   "category": "Barber",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Mr J's Barber Shop",
+   "category": "Barber",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "The Manor Barbers",
+   "category": "Barber",
+   "county": "Kerry",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Morgan For Men",
+   "category": "Barber",
+   "county": "Unknown",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": false
+  },
+  {
+   "name": "Naas Kickboxing and Fitness",
+   "category": "Kickboxing / gym",
+   "county": "Kildare",
+   "channel": "Email",
+   "first": "2026-12-11",
+   "stage": "Day 1 first touch",
+   "overdue": "",
+   "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
+   "response": "No reply",
+   "fitness": true
   }
  ],
  "history": [
+  {
+   "date": "2026-12-11",
+   "name": "Hybrid Training Facility",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — Hybrid Training Facility in Monaghan",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "KFitt Athletic",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — kfitt.ie",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Mi.Fitness",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — mifitness.ie isn't loading",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Legacy Performance",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — legacyperformance.ie isn't loading",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Munster Pro Fitness",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — munsterprofitness.ie isn't loading",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Ronnie Walsh Fitness",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — ronniewalsh.ie isn't loading",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Club Active Mullingar",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — the Club Active Mullingar website",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Ridha's Barbers",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — a website for Ridha's Barbers",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "The Barberhood",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — The Barberhood in Bantry",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "d'Barbers",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — d'Barbers in Fermoy",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Fir Barbers",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — a website for Fir Barbers",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Illyrian Barber",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — Illyrian Barber in Waterford",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Black Scorpion Barber",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — Black Scorpion Barber in Bray",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Dias Barber Shop",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — Dias Barber Shop in Gorey",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Classic Barbers",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — Classic Barbers in Thurles",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Mr J's Barber Shop",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — a website for Mr J's Barber Shop",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "The Manor Barbers",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — The Manor Barbers in Tralee",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Morgan For Men",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — a website for Morgan For Men",
+   "outcome": "No reply"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Naas Kickboxing and Fitness",
+   "channel": "Email",
+   "type": "First-touch email",
+   "angle": "First-touch — the security warning on naaskickboxingfitness.com",
+   "outcome": "No reply"
+  },
   {
    "date": "2026-12-09",
    "name": "Aoife McGill Personal Training",
@@ -3614,11 +4143,11 @@
  "outreach": {
   "dmsThisWeek": 0,
   "dmTarget": 25,
-  "emailsThisWeek": 8,
+  "emailsThisWeek": 27,
   "emailsLastWeek": 37,
   "thisWeekLabel": "w/c 7 Dec",
   "lastWeekLabel": "30–1 Dec",
-  "note": "This week (w/c 7 Dec): Emailer sent 8 approved Day 5 follow-ups on 9 Dec, 18:34–18:35, to the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee), each as a reply on its own 30 Nov thread. That catch-up was a late Day 5 with Day 9 folded in. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent. No replies or bounces. Day 14 finals for that batch are due Sun 13 Dec. Waiting on Charlie: a decision on the held Steph Fit Coaching first-touch and the held Intensity Fitness Day 9, whether to drop Youfit Lurgan, which of the 25 new first-touch DMs from the 6 Dec batch go out and who sends them, and the 16 first-touch emails from that batch. Last week (w/c 30 Nov): Emailer sent 9 first-touch gym and PT emails on 30 Nov, 12:51–12:52, then 13 cleaned follow-ups. On 1 Dec, 10:00:32–10:00:39, Emailer sent 14 Day-14 finals for the 16 Nov and 17 Nov batches. Those 14 sequences are finished and are on the January restart list, as are the four gyms whose finals went out 30 Nov (Limitless, O'Flaherty, Pure Grit and Fitsquad). A client email to Leon at Reform Barbershop ('Booking setup for Reform') was sent 1 Dec 10:33:43; that is client correspondence, not outreach, and Leon is off automated follow-ups."
+  "note": "This week (w/c 7 Dec): Emailer sent 8 approved Day 5 follow-ups on 9 Dec, 18:34–18:35, to the 30 Nov gym and PT batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee), each as a reply on its own 30 Nov thread. That catch-up was a late Day 5 with Day 9 folded in. Steph Fit Coaching, Intensity Fitness and Youfit Lurgan were not sent. No replies or bounces. Day 14 finals for that batch are due Sun 13 Dec. Emailer then sent 19 approved first-touch emails on 11 Dec, 13:59–14:00, from the 6 Dec prospect batch. Vertical Fitness Sligo was held back as Charlie asked. Day 5s for those 19 are due Wed 16 Dec. Steph Fit Coaching and Intensity Fitness are DNC, and Youfit Lurgan is dropped. Still waiting on Charlie: which of the 25 new first-touch DMs from the 6 Dec batch go out, and who sends them. Last week (w/c 30 Nov): Emailer sent 9 first-touch gym and PT emails on 30 Nov, 12:51–12:52, then 13 cleaned follow-ups. On 1 Dec, 10:00:32–10:00:39, Emailer sent 14 Day-14 finals for the 16 Nov and 17 Nov batches. Those 14 sequences are finished and are on the January restart list, as are the four gyms whose finals went out 30 Nov (Limitless, O'Flaherty, Pure Grit and Fitsquad). A client email to Leon at Reform Barbershop ('Booking setup for Reform') was sent 1 Dec 10:33:43; that is client correspondence, not outreach, and Leon is off automated follow-ups."
  },
  "sendPlanWeek": "Mon 23 – Fri 27 Nov",
  "sendPlanTarget": 79,
