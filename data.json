@@ -1,10 +1,10 @@
 {
- "asOf": "16 Dec 2026, 09:23 Dublin",
- "asOfISO": "2026-12-16T09:23+00:00",
+ "asOf": "17 Dec 2026, 09:18 Dublin",
+ "asOfISO": "2026-12-17T09:18+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-16T09:22:00+00:00"
+  "agents": "2026-12-17T09:18:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "16 Dec 09:22",
+   "last": "17 Dec 09:18",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (17 Dec 09:18). Applied the Prospector (16 Dec evening), Ledger and Chaser (17 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (16 Dec 09:22). Applied the 16 Dec Chaser, Cleaner and Ledger check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (15 Dec 09:22). Applied the 15 Dec Chaser and Ledger check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (14 Dec 17:20). No new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -103,7 +104,7 @@
    ],
    "queue": [
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now three days overdue",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now four days overdue",
     "Review the 41 rewritten first-touch Instagram DMs for the 14 Dec send (13 Dec batch of 26 plus 11 Dec batch of 15) and the risk note",
     "Review and approve the 19 cleaned first-touch emails from the 13 Dec batch, and decide whether DMs go first",
     "Review this week's 26-lead list from Prospector",
@@ -112,7 +113,7 @@
    ],
    "waiting": [
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now three days overdue",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now four days overdue",
     "Review the 41 rewritten first-touch Instagram DMs for the 14 Dec send (13 Dec batch of 26 plus 11 Dec batch of 15) and the risk note",
     "Review and approve the 19 cleaned first-touch emails from the 13 Dec batch, and decide whether DMs go first",
     "Review this week's 26-lead list from Prospector",
@@ -125,9 +126,10 @@
    "name": "Prospector",
    "role": "Finds leads with no or weak sites",
    "group": "lead",
-   "status": "waiting",
-   "last": "13 Dec 06:36",
+   "status": "idle",
+   "last": "16 Dec 23:35",
    "acts": [
+    "Built a Co. Donegal gyms and barbers prospect list, with top 10 picks for the next day (16 Dec evening)",
     "Sunday lead batch ready: 26 fresh leads researched for Monday review, including Northern Ireland barbers (13 Dec)",
     "Researched contact details for eight follow-up leads (10 Dec)",
     "Sunday lead batch ready: 25 fresh leads researched for Monday review",
@@ -208,8 +210,9 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "16 Dec 08:55",
+   "last": "17 Dec 09:00",
    "acts": [
+    "Daily check 17 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now four days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 16 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now three days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 15 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now two days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 14 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now one day overdue. Chaser sent nothing.",
@@ -222,7 +225,7 @@
     "Sent four approved follow-ups on 23 Nov: Donegal Denture Clinic, Limitless, O'Flaherty Fitness and Pure Grit"
    ],
    "queue": [
-    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, three days overdue. The Industrial Fitness Newbridge card is now stale",
+    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, four days overdue. The Industrial Fitness Newbridge card is now stale",
     "Youfit Lurgan is dropped (Charlie, 10 Dec). No further follow-ups",
     "Steph Fit Coaching and Intensity Fitness are DNC. Their held drafts are never sent"
    ],
@@ -307,8 +310,9 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "16 Dec 09:04",
+   "last": "17 Dec 08:56",
    "acts": [
+    "Ran the daily Stripe check on 17 Dec. One once-off setup fee received; nothing overdue and no failed cards.",
     "Ran the daily Stripe check on 16 Dec. No new client payments, subscriptions, or overdue items to escalate.",
     "Ran the daily Stripe check on 15 Dec. No new client payments, subscriptions, or overdue items to escalate.",
     "Ran the daily Stripe check on 14 Dec. No new client payments, subscriptions, or overdue items to escalate.",
@@ -420,6 +424,26 @@
   }
  },
  "ticker": [
+  {
+   "t": "17 Dec 09:18",
+   "who": "Chief",
+   "text": "Twice-daily Mission Control refresh from every bot's latest check-in. No new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "17 Dec 09:00",
+   "who": "Chaser",
+   "text": "Daily check: no replies, bounces or sends for the 30 Nov gym batch. The 8 Day 14 final cards are still with Charlie, four days overdue."
+  },
+  {
+   "t": "17 Dec 08:56",
+   "who": "Ledger",
+   "text": "Daily Stripe check: one once-off setup fee received; nothing overdue and no failed cards."
+  },
+  {
+   "t": "16 Dec 23:35",
+   "who": "Prospector",
+   "text": "Built a Co. Donegal gyms and barbers prospect list, with top 10 picks for the next day."
+  },
   {
    "t": "16 Dec 09:22",
    "who": "Chief",
@@ -2967,7 +2991,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -2979,7 +3003,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -2991,7 +3015,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -3003,7 +3027,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -3015,7 +3039,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -3027,7 +3051,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -3039,7 +3063,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -3051,7 +3075,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3063,7 +3087,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3075,7 +3099,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3087,7 +3111,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3099,7 +3123,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3111,7 +3135,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3123,7 +3147,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3135,7 +3159,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3147,7 +3171,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3159,7 +3183,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3171,7 +3195,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": false
@@ -3183,7 +3207,7 @@
    "channel": "Email",
    "first": "2026-12-11",
    "stage": "Day 1 first touch",
-   "overdue": "",
+   "overdue": "Day 5 was due 16 Dec, not sent",
    "next": "First-touch email sent 11 Dec 2026, 13:59–14:00 Europe/Dublin by Emailer, reported as approved. No reply yet. Day 5 due Wed 16 Dec, Day 9 due Sun 20 Dec, Day 14 due Fri 25 Dec.",
    "response": "No reply",
    "fitness": true
@@ -5079,7 +5103,7 @@
    "niche": "Barbershop",
    "start": "2026-10-02",
    "terms": "Complimentary",
-   "status": "Live. Goal: collect the €350 setup fee by Fri 18 Dec 2026; Charlie meets Leon Mon 14 Dec evening for the Acuity sign-up"
+   "status": "Live. €350 setup fee paid in full via Stripe on 16 Dec 2026 (was due by Fri 18 Dec). Monthly subscription sign-up still pending"
   }
  ],
  "opportunities": [
@@ -5201,7 +5225,7 @@
   "arr": 1500,
   "stripeCollected": 0,
   "potentialMrr": 639,
-  "setupCollected": 550,
+  "setupCollected": 900,
   "monthlyCosts": 8.15,
   "breakdown": [
    {
