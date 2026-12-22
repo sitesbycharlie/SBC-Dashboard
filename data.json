@@ -1,10 +1,10 @@
 {
- "asOf": "21 Dec 2026, 17:19 Dublin",
- "asOfISO": "2026-12-21T17:19+00:00",
+ "asOf": "22 Dec 2026, 09:18 Dublin",
+ "asOfISO": "2026-12-22T09:18+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-21T17:19:00+00:00"
+  "agents": "2026-12-22T09:18:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "21 Dec 17:19",
+   "last": "22 Dec 09:18",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (22 Dec 09:18). Applied the Chaser and Ledger (22 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (21 Dec 09:22). Applied the Prospector (20 Dec), Compass, Emailer, DMer, Cleaner, Chaser and Ledger (21 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (18 Dec 09:17). Applied the Chaser and Ledger (18 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (17 Dec 17:15). Applied the Keeper (17 Dec 09:34) check-in. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -106,18 +107,16 @@
    ],
    "queue": [
     "Approve the year-end sprint: 25 Instagram DMs and 25 emails (15 of each Mon 21 Dec, 10 of each Tue 22 Dec)",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now eight days overdue",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nine days overdue",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
-    "Press Pay out in Stripe for the cleared balance (manual payouts)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed"
    ],
    "waiting": [
     "Approve the year-end sprint: 25 Instagram DMs and 25 emails (15 of each Mon 21 Dec, 10 of each Tue 22 Dec)",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now eight days overdue",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nine days overdue",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
-    "Press Pay out in Stripe for the cleared balance (manual payouts)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed"
@@ -212,8 +211,9 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "21 Dec 08:57",
+   "last": "22 Dec 09:01",
    "acts": [
+    "Daily check 22 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now nine days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 21 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now eight days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 18 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now five days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 17 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now four days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
@@ -228,7 +228,7 @@
     "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch. Their Day 14s, due 29 Nov, are cleaned and still unsent, now overdue"
    ],
    "queue": [
-    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, eight days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
+    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, nine days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
     "Youfit Lurgan is dropped (Charlie, 10 Dec). No further follow-ups",
     "Steph Fit Coaching and Intensity Fitness are DNC. Their held drafts are never sent"
    ],
@@ -314,9 +314,10 @@
    "name": "Ledger",
    "role": "CFO · Stripe and payments",
    "group": "money",
-   "status": "waiting",
-   "last": "21 Dec 09:00",
+   "status": "idle",
+   "last": "22 Dec 09:05",
    "acts": [
+    "Ran the daily Stripe check on 22 Dec. The manual payout to the bank is confirmed paid. No new payments, failed cards, refunds or overdue items.",
     "Ran the daily Stripe check on 21 Dec. No new payments, failed cards, refunds or disputes, and nothing newly overdue. Cleared funds are ready for payout.",
     "Ran the daily Stripe check on 18 Dec. No new client payments, subscriptions, or overdue items to escalate.",
     "Ran the daily Stripe check on 17 Dec. One once-off setup fee received; nothing overdue and no failed cards.",
@@ -327,12 +328,8 @@
     "Ran the daily Stripe check. No new client payments, subscriptions, or overdue items to escalate.",
     "Created three website design payment links for a client and switched off their old setup-plus-monthly link"
    ],
-   "queue": [
-    "Cleared Stripe balance is ready to pay out (payouts are manual)"
-   ],
-   "waiting": [
-    "Press Pay out in Stripe to move the cleared balance to the bank"
-   ]
+   "queue": [],
+   "waiting": []
   },
   "compass": {
    "id": "compass",
@@ -435,6 +432,21 @@
   }
  },
  "ticker": [
+  {
+   "t": "22 Dec 09:18",
+   "who": "Chief",
+   "text": "Morning Mission Control refresh. Chaser and Ledger check-ins applied. Year-end sprint packs are still with Charlie for approval; no new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "22 Dec 09:05",
+   "who": "Ledger",
+   "text": "Daily Stripe check: manual payout to the bank confirmed paid. No new payments, failed cards or overdue items."
+  },
+  {
+   "t": "22 Dec 09:01",
+   "who": "Chaser",
+   "text": "Daily check: no replies, bounces or sends for the 30 Nov gym batch. The 8 Day 14 final cards are still with Charlie, nine days overdue."
+  },
   {
    "t": "21 Dec 17:19",
    "who": "Chief",
