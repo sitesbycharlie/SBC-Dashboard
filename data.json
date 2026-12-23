@@ -1,10 +1,10 @@
 {
- "asOf": "22 Dec 2026, 09:18 Dublin",
- "asOfISO": "2026-12-22T09:18+00:00",
+ "asOf": "23 Dec 2026, 09:20 Dublin",
+ "asOfISO": "2026-12-23T09:20+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-22T09:18:00+00:00"
+  "agents": "2026-12-23T09:20:00+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "22 Dec 09:18",
+   "last": "23 Dec 09:20",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (23 Dec 09:20). Applied the Emailer, Chaser and Ledger (23 Dec) check-ins. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (22 Dec 09:18). Applied the Chaser and Ledger (22 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (21 Dec 09:22). Applied the Prospector (20 Dec), Compass, Emailer, DMer, Cleaner, Chaser and Ledger (21 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (18 Dec 09:17). Applied the Chaser and Ledger (18 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -106,16 +107,16 @@
     "Logged 13 follow-up emails sent 30 Nov by Emailer: folded Day 9/14s for Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym; folded Day 5/9s for MriduYoga, Orlaith's Barber Shop and AAlba Foot Clinic; and Day 5s for Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty"
    ],
    "queue": [
-    "Approve the year-end sprint: 25 Instagram DMs and 25 emails (15 of each Mon 21 Dec, 10 of each Tue 22 Dec)",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nine days overdue",
+    "Outreach is on hold until January 2027 (Charlie). The year-end sprint emails were not sent; DMer's 25 year-end DMs are still listed as awaiting approval",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now ten days overdue (Chaser suggests binning or holding until January)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed"
    ],
    "waiting": [
-    "Approve the year-end sprint: 25 Instagram DMs and 25 emails (15 of each Mon 21 Dec, 10 of each Tue 22 Dec)",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nine days overdue",
+    "Outreach is on hold until January 2027 (Charlie). The year-end sprint emails were not sent; DMer's 25 year-end DMs are still listed as awaiting approval",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now ten days overdue (Chaser suggests binning or holding until January)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
@@ -180,9 +181,10 @@
    "name": "Emailer",
    "role": "Cold first-touch emails",
    "group": "lead",
-   "status": "waiting",
-   "last": "21 Dec 00:28",
+   "status": "idle",
+   "last": "23 Dec 08:47",
    "acts": [
+    "Charlie put all outreach on hold until January 2027, so the year-end sprint emails were not sent. Chill Hairdressing, Prior Male Grooming, Salon Twenty2 and Branch Hair Studio were dropped (23 Dec). Nothing sent.",
     "Rewrote all 25 year-end sprint emails (15 for Mon 21 Dec, 10 for Tue 22 Dec) in Charlie's new short, casual structure, ran them through Cleaner with live site checks and saved the cleaned pack (21 Dec). No business is in both the email and DM lists. Nothing sent.",
     "Drafted 19 first-touch emails from Prospector's 13 Dec batch; Cleaner tidied them. All 19 were checked against Sent with no matches, and live site checks were done on broken or dead site claims. Nothing sent (13 Dec).",
     "Sent 19 approved first-touch emails on 11 Dec, 13:59–14:00, from the 6 Dec prospect batch: Hybrid Training Facility, KFitt Athletic, Mi.Fitness, Legacy Performance, Munster Pro Fitness, Ronnie Walsh Fitness, Club Active Mullingar, Ridha's Barbers, The Barberhood, d'Barbers, Fir Barbers, Illyrian Barber, Black Scorpion Barber, Dias Barber Shop, Classic Barbers, Mr J's Barber Shop, The Manor Barbers, Morgan For Men and Naas Kickboxing and Fitness. Vertical Fitness Sligo was held back as Charlie asked. None of the 19 had been emailed before.",
@@ -194,16 +196,14 @@
     "Sent 13 cleaned follow-ups on 30 Nov: Limitless Gym & Fitness, O'Flaherty Fitness, Pure Grit Gym and Fitsquadgym (folded Day 9/14s due 1 Dec); MriduYoga, Orlaith's Barber Shop and AAlba Foot Clinic (folded Day 5/9s due 1 Dec); and Day 5s for Creamers Barbershop, Wall St Barber Shop, King & Crew Barbershop, Sparkling Nails, Nikki's Beauty Salon and Vicky's Make Up & Beauty. Intensity Day 9, Steph first-touch and the remaining Day 14s were not sent."
    ],
    "queue": [
-    "25 cleaned year-end sprint emails (15 Mon 21 Dec, 10 Tue 22 Dec) are ready for Charlie's review",
+    "All outreach is on hold until January 2027 (Charlie). The year-end sprint emails were not sent",
     "Day 5 follow-ups for the 19 first-touch emails sent 11 Dec are due Wed 16 Dec",
     "Day 14 finals for the 8 active 30 Nov gyms were due Sun 13 Dec; the cards are with Charlie, now overdue",
     "Vertical Fitness Sligo was held back as Charlie asked and was not emailed",
     "Steph Fit Coaching and Intensity Fitness are DNC (Charlie, 10 Dec). Their held drafts are never sent",
     "Remaining spill-list first-touch emails: Studio One Hair & Beauty, Frosses Coffee Well, Glam Lash by Grazka, Lydia's Beauty Rooms, Glamberry and Prestige Beauty Salon"
    ],
-   "waiting": [
-    "Approve the 25 year-end sprint emails (Mon 15, Tue 10), including any swaps or drops on flagged leads"
-   ]
+   "waiting": []
   },
   "chaser": {
    "id": "chaser",
@@ -211,8 +211,9 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "22 Dec 09:01",
+   "last": "23 Dec 09:02",
    "acts": [
+    "Daily check 23 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now ten days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 22 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now nine days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 21 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now eight days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 18 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now five days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
@@ -228,12 +229,12 @@
     "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch. Their Day 14s, due 29 Nov, are cleaned and still unsent, now overdue"
    ],
    "queue": [
-    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, nine days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
+    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, ten days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
     "Youfit Lurgan is dropped (Charlie, 10 Dec). No further follow-ups",
     "Steph Fit Coaching and Intensity Fitness are DNC. Their held drafts are never sent"
    ],
    "waiting": [
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee). Recommendation: bin Industrial Fitness and send at least Croílár, Aoife and DM Fitness, or bin the lot"
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch (Aoife McGill Personal Training, Charles Boxing Fitness, Midlands Strength, Industrial Fitness Newbridge, Croílár Studios, DM Fitness & Health, Smart Fitness Athlone and Hercules Gym Tralee). With Christmas two days away, the recommendation is to bin the lot, or hold any still wanted until January"
    ]
   },
   "cleaner": {
@@ -315,8 +316,9 @@
    "role": "CFO · Stripe and payments",
    "group": "money",
    "status": "idle",
-   "last": "22 Dec 09:05",
+   "last": "23 Dec 09:05",
    "acts": [
+    "Ran the daily Stripe check on 23 Dec. No new payments, failed cards, refunds, disputes or subscriptions, and nothing newly overdue.",
     "Ran the daily Stripe check on 22 Dec. The manual payout to the bank is confirmed paid. No new payments, failed cards, refunds or overdue items.",
     "Ran the daily Stripe check on 21 Dec. No new payments, failed cards, refunds or disputes, and nothing newly overdue. Cleared funds are ready for payout.",
     "Ran the daily Stripe check on 18 Dec. No new client payments, subscriptions, or overdue items to escalate.",
@@ -432,6 +434,26 @@
   }
  },
  "ticker": [
+  {
+   "t": "23 Dec 09:20",
+   "who": "Chief",
+   "text": "Morning Mission Control refresh. Emailer, Chaser and Ledger check-ins applied. Outreach is on hold until January 2027; no new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "23 Dec 09:05",
+   "who": "Ledger",
+   "text": "Daily Stripe check: no new payments, failed cards, refunds or subscriptions, and nothing newly overdue."
+  },
+  {
+   "t": "23 Dec 09:02",
+   "who": "Chaser",
+   "text": "Daily check: no replies, bounces or sends for the 30 Nov gym batch. The 8 Day 14 final cards are still with Charlie, ten days overdue."
+  },
+  {
+   "t": "23 Dec 08:47",
+   "who": "Emailer",
+   "text": "Charlie put all outreach on hold until January 2027. The year-end sprint emails were not sent and four salons were dropped."
+  },
   {
    "t": "22 Dec 09:18",
    "who": "Chief",
