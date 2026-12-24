@@ -1,10 +1,10 @@
 {
- "asOf": "24 Dec 2026, 09:17 Dublin",
- "asOfISO": "2026-12-24T09:17+00:00",
+ "asOf": "24 Dec 2026, 17:18 Dublin",
+ "asOfISO": "2026-12-24T17:18+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-24T09:17:00+00:00"
+  "agents": "2026-12-24T17:17:58+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "24 Dec 09:17",
+   "last": "24 Dec 17:17",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (24 Dec 17:17). Applied Keeper's 24 Dec site scout. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (24 Dec 09:17). Applied the Chaser and Ledger (24 Dec) check-ins. Outreach is on hold until January 2027; a January restart pack was prepared for review. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (23 Dec 09:20). Applied the Emailer, Chaser and Ledger (23 Dec) check-ins. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (22 Dec 09:18). Applied the Chaser and Ledger (22 Dec) check-ins. No new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -291,8 +292,9 @@
    "role": "Client site guardian · scouts every client site from onboarding",
    "group": "clients",
    "status": "waiting",
-   "last": "21 Dec 09:35",
+   "last": "24 Dec 09:36",
    "acts": [
+    "Scouted all four client sites on 24 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 21 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 17 Dec: all up, certificates valid; one minor Blueberry Tearooms navigation issue sent for review",
     "Scouted all four client sites on 14 Dec: all up, certificates valid, no new issues",
@@ -437,6 +439,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "24 Dec 17:17",
+   "who": "Chief",
+   "text": "Evening Mission Control refresh. Keeper's 24 Dec site scout applied. Outreach is on hold until January 2027; no new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "24 Dec 09:36",
+   "who": "Keeper",
+   "text": "Scouted all four client sites: all up, certificates valid, nothing new to report."
+  },
   {
    "t": "24 Dec 09:17",
    "who": "Chief",
