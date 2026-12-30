@@ -1,10 +1,10 @@
 {
- "asOf": "29 Dec 2026, 09:19 Dublin",
- "asOfISO": "2026-12-29T09:19+00:00",
+ "asOf": "30 Dec 2026, 09:14 Dublin",
+ "asOfISO": "2026-12-30T09:14+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-29T09:19:04+00:00"
+  "agents": "2026-12-30T09:14:01+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,10 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "29 Dec 09:19",
+   "last": "30 Dec 09:14",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (30 Dec 09:14). Applied Chaser's 30 Dec daily check. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
+    "Twice-daily Mission Control refresh from every bot's latest check-in (29 Dec 17:21). No new check-ins. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (29 Dec 09:19). Applied Chaser's 29 Dec daily check. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (28 Dec 17:25). Applied Keeper's 28 Dec site scout. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (28 Dec 09:16). Applied the Prospector (27 Dec), Chaser and Ledger (28 Dec) check-ins. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec. Ledger's Stripe check could not run because Stripe needs to be signed in again.",
@@ -114,7 +116,7 @@
    "queue": [
     "Reconnect Stripe so Ledger's daily finance check can run",
     "Outreach is on hold until January 2027 (Charlie). The year-end sprint emails were not sent; DMer's 25 year-end DMs are still listed as awaiting approval",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now sixteen days overdue (Chaser suggests binning or holding until January)",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now seventeen days overdue (Chaser suggests binning or holding until January)",
     "Review Prospector's Sunday 27 Dec lead batch (11 fitness leads)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
@@ -124,7 +126,7 @@
    "waiting": [
     "Reconnect Stripe so Ledger's daily finance check can run",
     "Outreach is on hold until January 2027 (Charlie). The year-end sprint emails were not sent; DMer's 25 year-end DMs are still listed as awaiting approval",
-    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now sixteen days overdue (Chaser suggests binning or holding until January)",
+    "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now seventeen days overdue (Chaser suggests binning or holding until January)",
     "Review Prospector's Sunday 27 Dec lead batch (11 fitness leads)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
     "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
@@ -223,8 +225,9 @@
    "role": "Follow-ups and reply watch",
    "group": "lead",
    "status": "waiting",
-   "last": "29 Dec 08:58",
+   "last": "30 Dec 08:59",
    "acts": [
+    "Daily check 30 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now seventeen days overdue. Charlie was nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 29 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now sixteen days overdue. Charlie was nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 28 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now fifteen days overdue. Charlie was nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
     "Daily check 25 Dec: no replies, bounces or sends for the 30 Nov gym batch since 13 Dec. The 8 Day 14 final cards from 13 Dec are still with Charlie, now twelve days overdue. Charlie was already nudged on 14 Dec, so no repeat nudge today. Chaser sent nothing.",
@@ -245,7 +248,7 @@
     "Sent nine approved catch-up follow-ups on 24 Nov ~13:43 for the 16 Nov batch. Their Day 14s, due 29 Nov, are cleaned and still unsent, now overdue"
    ],
    "queue": [
-    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, sixteen days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
+    "8 Day 14 final cards for the 30 Nov gym batch (due Sun 13 Dec) are with Charlie, seventeen days overdue. The Industrial Fitness Newbridge card is stale (its HYROX session was 13 Dec)",
     "Youfit Lurgan is dropped (Charlie, 10 Dec). No further follow-ups",
     "Steph Fit Coaching and Intensity Fitness are DNC. Their held drafts are never sent"
    ],
@@ -459,6 +462,21 @@
   }
  },
  "ticker": [
+  {
+   "t": "30 Dec 09:14",
+   "who": "Chief",
+   "text": "Morning Mission Control refresh. Chaser's 30 Dec daily check applied. Outreach is on hold until January 2027; no new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "30 Dec 08:59",
+   "who": "Chaser",
+   "text": "Daily check: no replies, bounces or sends for the 30 Nov gym batch. The 8 Day 14 final cards are still with Charlie, seventeen days overdue."
+  },
+  {
+   "t": "29 Dec 17:21",
+   "who": "Chief",
+   "text": "Evening Mission Control refresh. No new check-ins. Outreach is on hold until January 2027; no new email or DM sends since 11 Dec."
+  },
   {
    "t": "29 Dec 09:19",
    "who": "Chief",
