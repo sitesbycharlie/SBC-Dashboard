@@ -1,10 +1,10 @@
 {
- "asOf": "31 Dec 2026, 09:21 Dublin",
- "asOfISO": "2026-12-31T09:21+00:00",
+ "asOf": "31 Dec 2026, 17:23 Dublin",
+ "asOfISO": "2026-12-31T17:23+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2026-12-31T09:21:51+00:00"
+  "agents": "2026-12-31T17:23:29+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "31 Dec 09:21",
+   "last": "31 Dec 17:23",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (31 Dec 17:23). Applied Keeper's 31 Dec site scout. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (31 Dec 09:21). Applied Chaser's 31 Dec daily check and Ledger's 31 Dec Stripe check. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (30 Dec 17:19). No new check-ins. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (30 Dec 09:14). Applied Chaser's 30 Dec daily check. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -309,8 +310,9 @@
    "role": "Client site guardian · scouts every client site from onboarding",
    "group": "clients",
    "status": "waiting",
-   "last": "28 Dec 09:43",
+   "last": "31 Dec 09:34",
    "acts": [
+    "Scouted all four client sites on 31 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 28 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 24 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 21 Dec: all up, certificates valid, nothing new to report",
@@ -460,6 +462,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "31 Dec 17:23",
+   "who": "Chief",
+   "text": "Evening Mission Control refresh. Keeper's 31 Dec site scout applied. Outreach is on hold until January 2027; no new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "31 Dec 09:34",
+   "who": "Keeper",
+   "text": "Scouted all four client sites: all up, certificates valid, nothing new to report."
+  },
   {
    "t": "31 Dec 09:21",
    "who": "Chief",
@@ -1449,16 +1461,6 @@
    "t": "23 Nov 15:10",
    "who": "Emailer",
    "text": "The first-touch email to T's Barbers bounced; the address is not valid. The email follow-up has been cancelled."
-  },
-  {
-   "t": "23 Nov 15:11",
-   "who": "Emailer",
-   "text": "Sent five first-touch emails: Intensity Fitness, MriduYoga, Orlaith's Barber Shop, T's Barbers and AAlba Foot Clinic. The T's Barbers message later bounced."
-  },
-  {
-   "t": "23 Nov 15:08",
-   "who": "DMer",
-   "text": "Charlie approved the Aoife McGill and Steph Fit messages and sent them himself."
   }
  ],
  "workflows": [
