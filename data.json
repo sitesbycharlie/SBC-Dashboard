@@ -1,10 +1,10 @@
 {
- "asOf": "1 Jan 2027, 09:17 Dublin",
- "asOfISO": "2027-01-01T09:17+00:00",
+ "asOf": "1 Jan 2027, 17:22 Dublin",
+ "asOfISO": "2027-01-01T17:22+00:00",
  "sources": {
   "crm": "CRM canvas 7a235316 (7a235316-98f7-46da-94da-ebcf65fa7288)",
   "tracker": "2026-12-03 ~08:55 Europe/Dublin",
-  "agents": "2027-01-01T09:17:56+00:00"
+  "agents": "2027-01-01T17:22:01+00:00"
  },
  "footer": "Snapshot from each bot's latest activity, the follow-up tracker and the Client Generation CRM. The page checks for a new data.json every 10 minutes; numbers change only when data.json is updated in the repo. Lab Rat is Charlie's standalone consultant and isn't tracked here. No email addresses, social handles or phone numbers are published.",
  "groups": [
@@ -86,8 +86,9 @@
    "role": "Chief of Staff · the hub",
    "group": "top",
    "status": "waiting",
-   "last": "1 Jan 09:17",
+   "last": "1 Jan 17:22",
    "acts": [
+    "Twice-daily Mission Control refresh from every bot's latest check-in (1 Jan 17:22). Applied Keeper's 1 Jan client review. No new email or DM sends since the 19 first-touch emails on 11 Dec; every send still requires Charlie's approval.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (1 Jan 09:17). Applied Chaser's 1 Jan daily check and Ledger's 1 Jan Stripe check. No new email or DM sends since the 19 first-touch emails on 11 Dec; every send still requires Charlie's approval.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (31 Dec 17:23). Applied Keeper's 31 Dec site scout. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
     "Twice-daily Mission Control refresh from every bot's latest check-in (31 Dec 09:21). Applied Chaser's 31 Dec daily check and Ledger's 31 Dec Stripe check. Outreach is on hold until January 2027; no new email or DM sends since the 19 first-touch emails on 11 Dec.",
@@ -122,7 +123,7 @@
     "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nineteen days overdue (Chaser recommends binning them or rechecking the facts before sending any in January)",
     "Review Prospector's Sunday 27 Dec lead batch (11 fitness leads)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
-    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
+    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms; speak with Kass PT about continuing, and approve or discard Keeper's January check-in drafts",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed"
    ],
@@ -131,7 +132,7 @@
     "Send or bin the 8 Day 14 final cards for the 30 Nov gym batch, due 13 Dec and now nineteen days overdue (Chaser recommends binning them or rechecking the facts before sending any in January)",
     "Review Prospector's Sunday 27 Dec lead batch (11 fitness leads)",
     "Review Prospector's Sunday 20 Dec lead batch (29 leads)",
-    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms, and approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
+    "Decide whether to enable Enforce HTTPS on Blueberry Tearooms; speak with Kass PT about continuing, and approve or discard Keeper's January check-in drafts",
     "Approve the cleaned Reform Barbershop reply and the DT Fitness text",
     "Steph Fit Coaching and Intensity Fitness are DNC (do not contact, Charlie 10 Dec) and Youfit Lurgan is dropped. No decision needed"
    ]
@@ -312,8 +313,9 @@
    "role": "Client site guardian · scouts every client site from onboarding",
    "group": "clients",
    "status": "waiting",
-   "last": "31 Dec 09:34",
+   "last": "1 Jan 09:52",
    "acts": [
+    "Completed the January client review on 1 Jan, with update ideas and check-in drafts.",
     "Scouted all four client sites on 31 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 28 Dec: all up, certificates valid, nothing new to report",
     "Scouted all four client sites on 24 Dec: all up, certificates valid, nothing new to report",
@@ -329,11 +331,10 @@
     "Monthly check-ins run from 1 Dec"
    ],
    "queue": [
-    "December check-in drafts for Kass PT and Michael Roarty Fitness are waiting for Charlie"
+    "Charlie to speak with Kass PT about continuing, and to approve or discard the January check-in drafts"
    ],
    "waiting": [
-    "Approve or bin the December check-in drafts for Kass PT and Michael Roarty Fitness",
-    "Say whether the 26 Nov Kass call happened"
+    "Speak with Kass PT about continuing, and approve or discard the January check-in drafts"
    ]
   },
   "ledger": {
@@ -465,6 +466,16 @@
   }
  },
  "ticker": [
+  {
+   "t": "1 Jan 17:22",
+   "who": "Chief",
+   "text": "Evening Mission Control refresh. Keeper's 1 Jan client review applied. No new email or DM sends since 11 Dec."
+  },
+  {
+   "t": "1 Jan 09:52",
+   "who": "Keeper",
+   "text": "Completed the January client review, with update ideas and check-in drafts. Waiting for Charlie to speak with Kass PT about continuing and to approve or discard the drafts."
+  },
   {
    "t": "1 Jan 09:17",
    "who": "Chief",
@@ -1454,16 +1465,6 @@
    "t": "23 Nov 15:45",
    "who": "Chief",
    "text": "Refreshed every bot card from today's transcripts. Tapa Gym has no public email, so the Friday email is skipped. T's Barbers will be reached via Facebook or Booksy."
-  },
-  {
-   "t": "23 Nov 15:42",
-   "who": "Prospector",
-   "text": "Confirmed Tapa Gym has no public email. The remaining channel is phone."
-  },
-  {
-   "t": "23 Nov 15:42",
-   "who": "Emailer",
-   "text": "Tapa Gym cannot go on the email list (no public email). The Friday first-touch slot is skipped."
   }
  ],
  "workflows": [
